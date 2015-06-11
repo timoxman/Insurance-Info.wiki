@@ -4,6 +4,7 @@ Contents:
 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
+* [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
 
 ###Modules 
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client) 
