@@ -9,3 +9,7 @@ Looks absolutely stunning, new professional corporate and 'brand able'
 Smoking fields moving buttons
 
 Templated core products that can be manipulated - (cf. product agnostic)
+
+Lightweight
+
+Built to be implemented
