@@ -8,6 +8,7 @@ Contents:
 ###Modules 
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client) 
 2. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
+3. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
 3. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
 4. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow) 
 5. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
