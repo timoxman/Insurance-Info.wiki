@@ -12,4 +12,4 @@ Templated core products that can be manipulated - (cf. product agnostic)
 
 Lightweight
 
-Built to be implemented
+Built to be implemented - system generates documentation, deals with change control. Use system to build system
