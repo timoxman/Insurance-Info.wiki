@@ -4,6 +4,7 @@ Contents:
 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
+* [Technology & Architecture](https://github.com/timoxman/Insurance-Info/wiki/Technology)
 * [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
 
 ###Modules 
