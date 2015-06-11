@@ -2,14 +2,14 @@ Welcome to the Insurance-Info wiki!
 
 Contents:
 
-* [Idea]() 
-* [Principles]
+* [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
+* [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
 
 ###Modules 
-1. [Client] 
-2. [Policy] 
-3. [Claims] 
-4. [Workflow] 
-5. [User] 
-6. [Admin] 
-7. [Reporting]
+1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client) 
+2. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
+3. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
+4. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow) 
+5. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
+6. [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
+7. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
