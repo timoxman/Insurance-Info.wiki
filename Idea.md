@@ -14,6 +14,6 @@ Some old tech, some new, most new stuff is written in Java, C or MS stack. They 
 
 With latest tech (Rails, Angular), you can build quickly an equivalent system, feature rich, beautiful interface, hosted solution, configurable, but not too configurable that its hard to implement. Auto testing, migration of config into live. 
 
-This would be attractive to smaller insurance companies and MGA (managing general agents) They would be more receptive to new entrants and more likely to evaluate the offering on functionalist, price and look rather than reputation.
+This would be attractive to smaller insurance companies and MGA (managing general agents) They would be more receptive to new entrants and more likely to evaluate the offering on functionality, price and look rather than reputation of the company.
 
 [Show it to](https://github.com/timoxman/Insurance-Info/wiki/Show)
