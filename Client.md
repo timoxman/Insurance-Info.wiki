@@ -6,5 +6,5 @@ Create client
 Amend Client
 
 
-Optional functionaility
+#####Optional functionaility
 * Merge clients
