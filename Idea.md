@@ -1,6 +1,6 @@
 Build a Policy administration System (PAS)
 
-This is a system which allows you to run your own insurance company, recording details of the insurance company clients, the policies inforce and the claims made against those polices.
+This is a system which allows you to run your own insurance company, recording details of the insurance company's clients, the policies that they write and the claims made against those polices.
 
 There are many suppliers out there including
 * Sapiens IDIT
