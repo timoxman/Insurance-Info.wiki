@@ -12,6 +12,8 @@ There are many suppliers out there including
 
 Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
+Insurance companies normally buy package insurance solutions, to leverage newer technology, share costs with other insurers, because they are not in technology they don't want to build themselves.
+
 With latest tech (Rails, Angular), you can build quickly an equivalent system, feature rich, beautiful interface, hosted solution, configurable, but not too configurable that its hard to implement. Auto testing, migration of config into live. 
 
 This would be attractive to smaller insurance companies and MGA (managing general agents) They would be more receptive to new entrants and more likely to evaluate the offering on functionality, price and look rather than reputation of the company.
