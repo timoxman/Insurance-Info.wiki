@@ -1,6 +1,8 @@
 Build a Policy administration System (PAS)
 
-There are many out there including
+This is a system which allows you to run your own insurance company, recording details of the insurance company clients, the policies inforce and the claims made against those polices.
+
+There are many suppliers out there including
 * Sapiens IDIT
 * RDT Landscape
 * Salmon
@@ -8,8 +10,10 @@ There are many out there including
 * Moore Stephens - Rulebook
 * Quindell - Ice Policy
 
-Some old tech, some written in Java or MS stack. Don't look that nice. Very expensive, hard to configure hard and expensive to install.
+Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
-With latest tech, can build quickly an equivalent system, feature rich, hosted solution, configurable, but not too configurable that its hard to implement. Looks beautiful. Auto testing, migration of config into live. Go after the lower end of the market smaller MGA's etc.
+With latest tech (Rails, Angular), you can build quickly an equivalent system, feature rich, beautiful interface, hosted solution, configurable, but not too configurable that its hard to implement. Auto testing, migration of config into live. 
+
+This would be attractive to smaller insurance companies and MGA (managing general agents) They would be more receptive to new entrants and more likely to evaluate the offering on functionalist, price and look rather than reputation.
 
 [Show it to](https://github.com/timoxman/Insurance-Info/wiki/Show)
