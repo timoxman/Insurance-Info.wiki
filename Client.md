@@ -1,3 +1,5 @@
+Client segregation - between different trading entities
+
 Create client
 * Company/Individual
 * Title, Name, address*, telephone*
