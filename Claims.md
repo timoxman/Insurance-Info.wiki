@@ -11,6 +11,9 @@ Financials
 
 Functions
 * Amend claim
+  * amend detail info
+  * close claim
+  * reopen claim
 * Amend claim financials 
 * Make payments
 * Collect recoveries
