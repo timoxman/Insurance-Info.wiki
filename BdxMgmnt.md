@@ -1,0 +1,9 @@
+Coverholder management - functionality
+*  Onboarding new coverholder - workflow
+* Renewal of cover holder - workflow
+* storage of contracts
+* Information about cover holders - e.g.. frequency of submission
+
+Bdx Management
+* Validation of submissions eg. frequency/timeliness
+* Reporting
