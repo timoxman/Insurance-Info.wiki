@@ -21,3 +21,4 @@ Contents:
 8. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
 9. [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 10. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
+10. [Bordeaux Management](https://github.com/timoxman/Insurance-Info/wiki/BdxMgmnt)
