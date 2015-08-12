@@ -9,5 +9,9 @@ Ability to have an
 * Underwriter quoted product (maybe have benchmark rate generated)
   * online functionality (broker interactive)
   * Underwriter quote only. - risks come into the traditional office and the u/w sees the business before rate is sent out
+* Grossing up or not?
+  * Premium calculated and then 20% added on for commission (grossing up)
+  * Premium calculated and 20% taken from this to provide commission
+
 
 (Having this flexibility will allow you to differentiate your products and offering in the market place)
