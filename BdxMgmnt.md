@@ -9,3 +9,11 @@ Bdx Management
 * Support transactions: NB, CN, RN
 * Support VAT (for non insurance products), IPT structure
 * Reporting
+
+
+Competitors:
+* Watertrace - Bdx
+* Vipr Intrali
+* Knowledge Center
+* Total Objects - binder cloud
+* Catex - Pivot Point 2.0
