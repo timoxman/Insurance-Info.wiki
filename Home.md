@@ -7,6 +7,7 @@ Contents:
 * [System](https://github.com/timoxman/Insurance-Info/wiki/System)
 * [Technology & Architecture](https://github.com/timoxman/Insurance-Info/wiki/Technology)
 * [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
+* [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
 
 ###[Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) 
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client) 
