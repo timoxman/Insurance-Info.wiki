@@ -24,4 +24,6 @@ Helen B.
 James Barrowman - UI
 JDH
 Adam
-Dan Earl
+Dan Earl - broker
+
+Sales - Lorega (previous stingray customer)
