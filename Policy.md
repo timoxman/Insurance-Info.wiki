@@ -9,6 +9,9 @@ Templated sections/products (should be versioned)
 * Travel
 * Household
 
+####New business (NB)
+IPT calculations at section/transactional level
+
 ####Mid Term adjustments
 * out of step MTAs
 * MTA's can rate on rates at NB or on rates effective at effective date of MTA
