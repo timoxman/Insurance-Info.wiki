@@ -1,3 +1,3 @@
 Product definitions stored here
 
-[Security] definition
+[Security](https://github.com/timoxman/Insurance-Info/wiki/Security) definition
