@@ -10,6 +10,9 @@ Contents:
 * [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
 
 ###[Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) 
+
+[Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface)
+
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client) 
 2. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
 3. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
