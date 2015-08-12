@@ -3,6 +3,9 @@ The system needs to have a couple of USP's. (There is other software out there, 
 ####How is it going to be different and better than the rest?
 
 * Simple but lots of functionality
+  * Ability to store and report on lots of data
+  * flexibility to set system up in different ways 
+  * flexibility to allow business to be transacted in different ways
 * Easy to configure, allow the system to be adapted for different opportunities.
 * Allow configuration/Implementation process to be run in agile way
 * UI Looks absolutely stunning, new professional corporate and 'brand-able'
