@@ -10,6 +10,7 @@ Templated sections/products (should be versioned)
 * Household
 
 ####New business (NB)
+Enter customer data - client, policy and billing data
 IPT calculations at section/transactional level
 
 * Ability to add subjectivities (things that need to be fulfilled in order for policy to go on risk) to policy - from a list select subjectivities to be added or a piece of free text to be added. Add workflow to subjectivities so you can report to see what subjectivities are outstanding and need to be chased.
