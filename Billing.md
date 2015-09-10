@@ -16,3 +16,8 @@
 * Ability to calculate commission payments
 * Ability to create commission statements (in Excel?)
 * Ability to pay commission via direct credits.
+
+####Disbursement processing (premium refunds) 
+* Data entry of disbursement required
+* 2 level authorisation of payment
+* Direct credit process to pay customer
