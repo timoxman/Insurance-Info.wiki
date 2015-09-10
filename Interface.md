@@ -7,3 +7,5 @@ Standard set of info about each policy displayed on screen if in any policy
 Navigation to allow you to move around related clients/policies claims.. tree structure?
 
 Large pain to allow data entry and to display reports
+
+[Search Function] - allow you to find records in the system
