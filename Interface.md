@@ -8,4 +8,4 @@ Navigation to allow you to move around related clients/policies claims.. tree st
 
 Large pain to allow data entry and to display reports
 
-[Search Function] - allow you to find records in the system
+[Search Function](https://github.com/timoxman/Insurance-Info/wiki/search) - allow you to find records in the system
