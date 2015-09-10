@@ -1,1 +1,13 @@
-Interface to general ledger (GL)
+####Interfaces
+* Ability to Interface to general ledger (GL)
+
+####DD and BACS collections
+* Ability to create file of required dd payments.
+* Ability to process file of dd payments (scheduled task, interface to dd collection software) 
+  * Variety of providers of software to do this e.g... Albany BACS..
+* BACS fails/amdendments
+  * Ability to handle BACS rejections (ARRADs file), auto re submissions, letter generation, auto policy cancellation. (Non payment actions)
+  * Ability to process dd amendments (ADDACs file) eg. Account switches.
+
+####Card payments
+* Ability to interface to Datacash or similar(credit card payment provider, deals with tokenisation of credit card payments, means we don't have to store cc numbers)
