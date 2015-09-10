@@ -11,3 +11,8 @@
 
 ####Card payments
 * Ability to interface to Datacash or similar(credit card payment provider, deals with tokenisation of credit card payments, means we don't have to store cc numbers)
+
+####Commission payments
+* Ability to calculate commission payments
+* Ability to create commission statements (in Excel?)
+* Ability to pay commission via direct credits.
