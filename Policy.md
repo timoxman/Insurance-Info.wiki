@@ -9,8 +9,12 @@ Templated sections/products (should be versioned)
 * Travel
 * Household
 
+####Quote (QT)
+* Ability to generate new quote, data entry, validation (customer not reached maximum cover), rating. 
+* Ability to Interface to thunderhead to generate documentation.
+
 ####New business (NB)
-* Enter customer data - client, policy and billing data
+* Enter customer data - client, policy and billing data (validation of bank account information (bank Val?))
   * Receive data from other sources eg. aggregators
 * IPT calculations at section/transactional level
 
@@ -20,11 +24,18 @@ Templated sections/products (should be versioned)
 ####Mid Term adjustments
 * out of step MTAs
 * MTA's can rate on rates at NB or on rates effective at effective date of MTA
+* Ability to amend customers address, name, sex. No rate change
+* Ability to Add addition cover - dealt with by new business process
+* Ability to change rating factors - rating to be applied, new pro-rata rate generated.
+* Ability to change cover type (level term, increasing) - rate changes applied
 
 ####Cancelations
+* Ability to set policy status to canceled, store reason code.
+* Ability to process commission clawbacks
 
 ####Renewals
 
 ####Lapse
 
 ####Reinstatement
+* Functionality to cope with cancelation in error and reinstatements
