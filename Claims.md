@@ -10,6 +10,8 @@ Financials
 * Recoveries
 
 Functions
+* Validation of claims
+  * Supply feed of in force policy data to claims system to allow validation
 * Amend claim
   * amend detail info
   * close claim
