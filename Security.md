@@ -4,3 +4,8 @@ Roles based security.
 
 The security limits define the roles and responsibilities of different users.
 Allows Compliance - limiting screens to different user groups
+
+* Password complexity - displayed when creating a new password
+* Session inactivity - causes system to log out
+* Ability to interface User accounts with LDAP
+* 
