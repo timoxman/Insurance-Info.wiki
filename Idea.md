@@ -9,6 +9,8 @@ There are many suppliers out there including
 * Websure
 * Moore Stephens - Rulebook
 * Quindell - Ice Policy
+* Guidewire - Insurance Suite
+* Xuber - 
 
 Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
