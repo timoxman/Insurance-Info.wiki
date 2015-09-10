@@ -15,7 +15,7 @@ Amend Client
 View
 * Ability to view all of a customers quotes and policies in one place
   * (Customer record stored, and then additional records for each piece of cover, new versions of cover record written for each amendment)
-* Ability to interface to thunderhead (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section to retrieve prior documentation.
+* Ability to interface to thunderhead (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section) to retrieve prior documentation.
 
 #####Optional functionaility
 * Merge clients
