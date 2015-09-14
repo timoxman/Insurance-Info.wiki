@@ -21,3 +21,6 @@
 * Data entry of disbursement required
 * 2 level authorisation of payment
 * Direct credit process to pay customer
+
+####CREDIT CONTROL
+money in, premium required = matching...=> credit control
