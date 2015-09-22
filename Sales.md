@@ -1,6 +1,6 @@
 ###Sales
-Need an RFI response process.
-Tintech?
+* Need an [RFI](https://github.com/timoxman/Insurance-Info/wiki/RFI) response process.
+* Tintech?
 
 ###Project Documents
 * PID
