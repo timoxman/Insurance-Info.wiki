@@ -11,6 +11,8 @@ There are many suppliers out there including
 * Quindell - Ice Policy
 * Guidewire - Insurance Suite
 * Xuber - 
+* Accenture/Duck Creek - suite
+* SSP - Pure/Select Insurance
 
 Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
