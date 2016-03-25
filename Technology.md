@@ -2,6 +2,7 @@ Technology and Architecture
 
 * Ruby - Backend
   * Ruby on Rails
+    * simple to build CRUD quickly
   * business logic
   * Serve APIs to front end
 * Active Record/Progress
