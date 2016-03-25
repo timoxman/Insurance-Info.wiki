@@ -24,11 +24,8 @@ Contents:
 6. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
 7. [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 8. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
-
-
 9. [Billing and finance](https://github.com/timoxman/Insurance-Info/wiki/Billing)
 10. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
- 
 11. [Complaints](https://github.com/timoxman/Insurance-Info/wiki/Complaints)
 12. [Document Creation](https://github.com/timoxman/Insurance-Info/wiki/DocumentCreation)
 13. [Document Management System](https://github.com/timoxman/Insurance-Info/wiki/DMS)
