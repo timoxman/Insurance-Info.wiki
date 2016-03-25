@@ -12,5 +12,6 @@ Technology and Architecture
   * API calls
   * Online validation
 * CSS & Bootstrap - Styling
+    * Usability is key, absolute innovative beauty not required
 
 Coursera - taught course
