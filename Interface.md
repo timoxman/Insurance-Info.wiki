@@ -6,6 +6,6 @@ Standard set of info about each policy displayed on screen if in any policy
 
 Navigation to allow you to move around related clients/policies claims.. tree structure?
 
-Large pain to allow data entry and to display reports
+Large pane to allow data entry and to display reports
 
 [Search Function](https://github.com/timoxman/Insurance-Info/wiki/search) - allow you to find records in the system
