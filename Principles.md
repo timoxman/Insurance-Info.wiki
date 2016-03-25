@@ -2,6 +2,7 @@ The system needs to have a couple of USP's. (There is other software out there, 
 
 ####How is it going to be different and better than the rest?
 
+* Built in new tech (RoRails, Angular etc) - light, quick, functionally rich easy to test!
 * Simple but lots of functionality
   * Ability to store and report on lots of data
   * flexibility to set system up in different ways 
@@ -14,5 +15,5 @@ The system needs to have a couple of USP's. (There is other software out there, 
   * a set of core products with specific data capture, user flow are provided these provide the basis for products which are built which support the application.
 * Lightweight - not much code written, make it adaptable and easy to maintain, use the best frameworks
 * Built to be implemented - system generates documentation, deals with change control and promotions of configuration.  Use the system to build the system.
-* Hosted on the cloud - easy implementation, low start up costs for adoption.
+* Hosted on the cloud (SaaS)- easy implementation, low start up costs for adoption.
 * Micro-services, meta-programming - how do these techniques assist us?
