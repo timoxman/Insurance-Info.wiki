@@ -6,7 +6,7 @@ Create client
 * Role (controls data capture) - some added automatically
 * status eg
 * Attribute: VIP, bad payer, staff
-* relationships between clients
+* relationships between clients - intercompany relationships, add individual contacts to companies
 * Notes - text added (viewed on all polices) store text, who entered when, starred notes. (appear first)
 
 Amend Client
