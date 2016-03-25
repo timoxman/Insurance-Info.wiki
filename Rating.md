@@ -1,3 +1,6 @@
+Integrate with Excel Spreadsheet
+
+or
 
 Rating consists of two tables to generate rates
 * BaseRate table: columns: Rating factor(risk attribute) - low, Rating factor (risk attribute) high, base amount
