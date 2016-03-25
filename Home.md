@@ -9,7 +9,7 @@ Contents:
 * [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
 * [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
 
-###[EB Introduction] - an introduction to the initial problem we wish to solve.
+###[EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/ebProb) - an introduction to the initial problem we wish to solve.
 
 ###[Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) 
 
