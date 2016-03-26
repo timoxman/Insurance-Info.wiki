@@ -5,3 +5,5 @@ Agreement for developers - needed
 * lottery pay - have a lottery to decide who gets paid what
 
 two free sales - get at more knowledge
+
+[letter] 
