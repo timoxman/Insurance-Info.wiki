@@ -7,6 +7,7 @@ Agreement for developers - needed
 two free sales - get at more knowledge
 
 [letter](https://github.com/timoxman/Insurance-Info/wiki/letter) - to send to developers
+[opportunity](https://github.com/timoxman/Insurance-Info/wiki/opportunity) - intro to Makers
 
 ###uk developers
 * Aliants
