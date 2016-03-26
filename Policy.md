@@ -5,13 +5,19 @@ multi section
 Templated sections/products (should be versioned)
 * Motor
 * Fleet
-* Combined comercial
+* Combined commercial
 * Travel
 * Household
 
 ####Quote (QT)
-* Ability to generate new quote, data entry, validation (customer not reached maximum cover), rating. 
+* Ability to generate new quote, 
+  * validation (customer not reached maximum cover), 
+  * rating / interface to spreadsheet.
+  * store data entry: quote status, generate quote number
+* search for quote
+* copy quote
 * Ability to Interface to thunderhead to generate documentation.
+
 
 ####New business (NB)
 * Enter customer data - client, policy and billing data (validation of bank account information (bank Val?))
