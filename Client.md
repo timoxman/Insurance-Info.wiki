@@ -17,6 +17,9 @@ View
   * (Customer record stored, and then additional records for each piece of cover, new versions of cover record written for each amendment)
 * Ability to interface to thunderhead (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section) to retrieve prior documentation.
 
+add Notes - look like text messages, store message, type of message, who when. Cant edit.
+Filter to show notes of client, quote, both.
+
 #####Optional functionaility
 * Merge clients
 * Self employed (combination of individual and company)
