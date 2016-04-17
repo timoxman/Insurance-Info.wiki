@@ -15,8 +15,8 @@ After logging on - first screen to be displayed will be the search screen:
 ## Tables
 Where a table is displayed the same functionality is always available. A table will have:
 * A set of column headers - describing the data displayed
-* Under the column headers will be 
-* A set of data rows, displaying the data
+* Under the column headers will be controls to allow the column to be filtered, or sorted (ascending/descending)
+* A set of data rows, displaying the data 
 * At the end of each row will be an action button. Each row has a set of actions associated to it (allowing you to delete, edit, view restore the row)
 ** Actions available maybe limited by security 
 * The table will be paginated
