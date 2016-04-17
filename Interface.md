@@ -7,7 +7,7 @@ Features/areas of the screen
 *Summary Panel - display a standard set of sumay info about each client/quote/policy when you are performing any action on that entity.
 * (future enhancement) Navigation panel to allow you to move around related clients/policies claims.. tree structure?
 * Main Panel - Large pane to allow data entry, viewing records and to display reports
-+ (future enhancement) allow tabs so that more than one policy/client can be worked on at once
+*** (future enhancement) allow tabs so that more than one policy/client can be worked on at once
 
 After logging on - first screen to be displayed will be the search screen:
 * [Search Function](https://github.com/timoxman/Insurance-Info/wiki/search) - allow you to find records in the system
