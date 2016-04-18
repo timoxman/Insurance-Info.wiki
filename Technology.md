@@ -7,10 +7,11 @@ Technology and Architecture
   * Serve APIs to front end
 * Active Record/Progress
   * Database
-* AngularJS
+* AngularJS - other frameworks?
   * Front end rendering of pages, 
   * API calls
   * Online validation
+  * AJAX - realtime update of search fields...
 * CSS & Bootstrap - Styling
     * Usability is key, absolute innovative beauty not required
 
