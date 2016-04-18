@@ -8,6 +8,7 @@ Contents:
 * [Technology & Architecture](https://github.com/timoxman/Insurance-Info/wiki/Technology)
 * [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
 * [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
+* [Glossary](https://github.com/timoxman/Insurance-Info/wiki/Glossary) 
 
 ####[EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/ebProb) - an introduction to the initial problem we wish to solve.
 
