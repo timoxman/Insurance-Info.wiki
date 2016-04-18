@@ -17,3 +17,7 @@ The system needs to have a couple of USP's. (There is other software out there, 
 * Built to be implemented - system generates documentation, deals with change control and promotions of configuration.  Use the system to build the system.
 * Hosted on the cloud (SaaS)- easy implementation, low start up costs for adoption.
 * Micro-services, meta-programming - how do these techniques assist us?
+
+#### How's it not going to be better
+* Its not going to be the most functionally rich application
+* It's not going to be hosted locally
