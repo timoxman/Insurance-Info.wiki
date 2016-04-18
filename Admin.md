@@ -27,7 +27,29 @@ So that the error message text is flexible the error messages will be stored on 
 * Message Text
 * Error/Warning
 
-### Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
+### Company Configuration Table 
+Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
+**Columns**
+* ID (not 0)
+* Company Name 
+
+### Custom list configuration Table
+(dependent on company, active from to), field configuration (for a different company, scheme have different validation rules)
+
+### Field configuration Table
+
+### Table configuration Table
+The rows on the table will be created 
+* ID
+* Company
+* Table Name
+* Table Label (how is the table described on the screen)
+* Tool Tip (multi line text box) (information provided when clicking help)
+* Hidden - boolean (is the table hidden from the user)
+* Create available - boolean (can a row be created)
+* Delete available - boolean (can a row be deleted)
+* Restore available - boolean (once a row is deleted is it able to be restored)
+
 
 [Product Builder](https://github.com/timoxman/Insurance-Info/wiki/ProductBuilder) - Product definitions stored here
 
@@ -37,14 +59,7 @@ So that the error message text is flexible the error messages will be stored on 
 
 ### Scheme Configuration Table(allow different rates), 
 
-### Custom list configuration Table
-(dependant on company, active from to), field configuration (for a different company, scheme have different validation rules)
 
-
-
-### Field configuration Table
-
-### Table configuration Table
 
 ### User Admin (create users), Security Role (allows you to do something within a particular company), 
 [Security](https://github.com/timoxman/Insurance-Info/wiki/Security) definition
