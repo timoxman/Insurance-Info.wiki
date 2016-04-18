@@ -15,25 +15,38 @@ The tables:
 * Background Colour - allow configuration (entered via RGB, Hex value)
 * Button Colour - allow configuration (entered via RGB, Hex value)
 * Other colours - not sure what other colours are required. (entered via RGB, Hex value)
+
 **Special Processing**
 * Only one record is allowed to be created on this table. (error message displayed if create 
 
-Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
-
-Product Configuration, Coverage Configuration, (eg. GIP,Life, DISP) 
-
-scheme configuration (allow different rates), 
-
-custom list configuration (dependant on company, active from to), field configuration (for a different company, scheme have different validation rules), 
-
-Field configuration Table
-
-Table configuration Table
-
-User Admin (create users), Security Role (allows you to do something within a particular company), 
-
-Client Role (eg.group risk policyholder, broker)
+### Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
 
 [Product Builder](https://github.com/timoxman/Insurance-Info/wiki/ProductBuilder) - Product definitions stored here
 
+### Product Configuration Table (ewg. Life, Health)
+
+### Coverage Configuration Table (eg. GIP,Life, DISP) 
+
+### Scheme Configuration Table(allow different rates), 
+
+### Custom list configuration Table
+(dependant on company, active from to), field configuration (for a different company, scheme have different validation rules)
+
+### Error Message Table 
+**Columns**
+* ID
+* Company
+* Message Text
+* Error/Warning
+
+### Field configuration Table
+
+### Table configuration Table
+
+### User Admin (create users), Security Role (allows you to do something within a particular company), 
 [Security](https://github.com/timoxman/Insurance-Info/wiki/Security) definition
+
+### Client Role (eg.group risk policyholder, broker)
+
+
+
