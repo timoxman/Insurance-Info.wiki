@@ -2,10 +2,10 @@
 The application is a simple CRUD application, Clients, Quotes, Policies and Claims (all entities) can be created, viewed and amended and associated to each other to allow the insurer/MGA to manage the portfolio of risks.
 
 #####U-update?
-Actually by CRUD I mean CRD, as records will generally not be updated, instead when something changes a new record is created and the old record is left in place this allows you to see how something has changed over time. Each record will have effective dates to show when that record contains valid data and when an alternative row should be considered
+Actually by CRUD I mean CRD, as records will generally not be updated, instead when something changes a new record is created and the old record is left in place this allows you to see how an entity has changed over time (Historical versions). Each record describing the entity will have effective dates to show when that record contains valid data and when an alternative row should be considered.
 
 #####D-delete?
-Actually I mean CR, because rows will not be deleted they will still exist but just marked as Deleted or no longer in force.
+Actually I mean CR, because rows will not be deleted they will still exist but just marked as Deleted or no longer in force. When some records are deleted they should be able to be restored. (un-deleting the entity)
 
 #####Our users
 The system should use a secure log on. Three groups of users will be added:
@@ -13,8 +13,10 @@ The system should use a secure log on. Three groups of users will be added:
 * Broker employees - to request policy changes to their clients policies/notify claims
 * Policyholders - to request changes to their policies/notify claims
 
-#####Reporting
-Its key that information entered into the system can be got back out and reported on. This will occur in two main ways.. Firstly some simple live reports should be available directly from the system. And secondly the system should migrate its database to a separate store nightly to generate daily MI(management information) reports.
+Think of this as a triangle of users all looking at the same information in a slightly different way, depending on the type of user they will be able to see different data and be able to perform different actions on that data.
 
-#####Configuration
-The key to the system is configuration. One system is to be built which will be able to fulfill the requirements of several different Insurance companies. This is achieved by having a configurable system. An insurance company will choose what sort of policy they wish to sell. To do this they will choose a 'base product' then configure it to match their business. Once this is complete they will be able to sell policies against that product 
+#####Reporting
+It's key that information entered into the system can be got back out and reported on. This will occur in two main ways.. Firstly some simple live reports should be available directly from the system. Reports generated directly from the system maybe tabular (and able to be downloaded into Excel) or graphical. Secondly the system should migrate its database to a separate store nightly to generate daily MI(management information) reports.
+
+#####Configuration & Flexibility.
+The key to the system is configuration. One system is to be built which will be able to fulfill the requirements of several different Insurance companies. This is achieved by having a configurable system. An insurance company will choose what sort of policy they wish to sell. To do this they will choose a 'base product' then configure it to match their business. Once this is complete they will be able to sell policies against that product. Over time the insurance company may wish to change the sort of products they want to sell, to amend the product (data capture, rates etc) they do not want come back to the developers all the time and instead need to be able to change the configuration themselves. 
