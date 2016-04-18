@@ -15,4 +15,6 @@ Technology and Architecture
 * CSS & Bootstrap - Styling
     * Usability is key, absolute innovative beauty not required
 
+Each of the modules should be independent of each other utilising some ideas from [Microservices](https://en.wikipedia.org/wiki/Microservices)
+
 Coursera - taught course
