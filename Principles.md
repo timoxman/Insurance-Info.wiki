@@ -1,4 +1,4 @@
-The system needs to have a couple of USP's. (There is other software out there, which you need to beat)
+The system needs to have a couple of USP's. (There is other software out there, which we need to beat in some areas)
 
 ####How is it going to be different and better than the rest?
 
