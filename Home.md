@@ -13,10 +13,12 @@ Contents:
 ####[EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/ebProb) - an introduction to the initial problem we wish to solve.
 
 ####[Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - overview of system components
+An introduction to the modules
 
 [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface)
 
 [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
+
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
 2. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
 3. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
