@@ -1,5 +1,5 @@
 #####CRUD
-The application is a simple CRUD application, Clients policies and claims can be created, viewed and amended and associated to each other to allow the insurer to manage the portfolio of risks.
+The application is a simple CRUD application, Clients, Quotes, Policies and Claims (all entities) can be created, viewed and amended and associated to each other to allow the insurer/MGA to manage the portfolio of risks.
 
 #####U-update?
 Actually by CRUD I mean CRD, as records will generally not be updated, instead when something changes a new record is created and the old record is left in place this allows you to see how something has changed over time. Each record will have effective dates to show when that record contains valid data and when an alternative row should be considered
