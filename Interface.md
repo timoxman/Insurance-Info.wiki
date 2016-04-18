@@ -10,7 +10,7 @@ After logging on - first screen to be displayed will be the search screen:
 
 ## Screens
 Features/areas of the screen
-* Once logged on all screen look the same.
+* Once logged on all screen look the same. (see ppt presentation)
 * Main Menu that can appear and hides - appears on left hand side/top.
 * Recent - Last quotes/clients touched - list last (say) 10 quotes which have been accessed by user. Allow user to go back quickly to them
 *Summary Panel - display a standard set of sumay info about each client/quote/policy when you are performing any action on that entity.
