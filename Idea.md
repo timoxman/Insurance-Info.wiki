@@ -14,6 +14,9 @@ There are many suppliers out there including
 ** Xuber - 
 * Accenture/Duck Creek - suite
 * SSP - Pure/Select Insurance
+* Majesco
+* Target (ex Harlosh)
+* hubio (Telematics provider)
 
 Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
