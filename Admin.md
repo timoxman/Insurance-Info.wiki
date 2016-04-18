@@ -7,8 +7,7 @@ The tables:
 
 ### Environment Configuration Table
 
-****Columns
-
+**Columns**
 * ID = 1
 * Name - name of the environment
 * Date and Time - the system should run from the date provided here, if blank use the system date
@@ -16,9 +15,7 @@ The tables:
 * Background Colour - allow configuration (entered via RGB, Hex value)
 * Button Colour - allow configuration (entered via RGB, Hex value)
 * Other colours - not sure what other colours are required. (entered via RGB, Hex value)
-
-****Special Processing
-
+**Special Processing**
 * Only one record is allowed to be created on this table. (error message displayed if create 
 
 Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
