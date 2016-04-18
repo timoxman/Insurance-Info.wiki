@@ -21,7 +21,6 @@ Contents:
 3. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
 4. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
 5. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
-
 6. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
 7. [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 8. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
