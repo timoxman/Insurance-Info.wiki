@@ -1,13 +1,23 @@
 Administration. - a key attribute of the system is the need for it to be flexible, the administration module of the system allows this to be possible. The flexibility of the system is controlled by a number of configuration tables. When set up the listed configuration would allow the client and quote parts of the system to work differently for different companies or products or schemes etc. providing the required flexibility.
 
-This part of the system allows a set of tables to be edited. The tables are independent of each other (except where stated).  
-For each table below a menu item should be available to allow to view the table. An action field should be available to view the record, edit the record, delete the record (mark record as deleted), restore the record (if previously deleted).
-Options should be available to create a new record, export the table to Excel, import the table to excel (import format the same as the format created when exported).
+In terms of functionality this part of the system is very simple. This part of the system allows a set of tables to be edited. The tables are independent of each other (except where stated). The clever part is how these tables are used in the rest of the system to control how the system works.
+Each table below should be available from its own sub menu option, below the Administration menu.
 
 The tables:
 
+Environment Configuration Table
+Columns
+* ID = 1
+* Name - name of the environment
+* Date and Time - the system should run from the date provided here, if blank use the system date
+* Logo - gif file uploaded - displayed on top left of main screen
+* Background Colour - allow configuration (entered via RGB, Hex value)
+* Button Colour - allow configuration (entered via RGB, Hex value)
+* Other colours - not sure what other colours are required. (entered via RGB, Hex value)
+Special Processing
+* Only one record is allowed to be created on this table. (error message displayed if create 
 
-Company Configuration (A user would belong to 1 or more company allow data segregation), 
+Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
 
 Product Configuration, Coverage Configuration, (eg. GIP,Life, DISP) 
 
