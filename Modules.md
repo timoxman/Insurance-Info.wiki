@@ -1,5 +1,3 @@
-Each of the modules should be independent of each other utilising some ideas from [Microservices](https://en.wikipedia.org/wiki/Microservices)
-
 The system is made up of several modules, each module controls the functions available to manipulate a particular entity, and the way that entity interacts with other entities within the system
 
 ### Client
