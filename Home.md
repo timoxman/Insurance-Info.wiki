@@ -16,13 +16,13 @@ Contents:
 
 [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface)
 
+[Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 1. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
 2. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
 3. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
 4. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
 5. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
 6. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
-7. [Admin](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 8. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
 9. [Billing and finance](https://github.com/timoxman/Insurance-Info/wiki/Billing)
 10. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
