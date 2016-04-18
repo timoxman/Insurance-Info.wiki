@@ -9,7 +9,7 @@ The tables:
 
 **Columns**
 * ID = 1
-* Name - name of the environment
+* Environment Name - name of the environment eg. Test, Live
 * Date and Time - the system should run from the date provided here, if blank use the system date
 * Logo - gif file uploaded - displayed on top left of main screen
 * Background Colour - allow configuration (entered via RGB, Hex value)
@@ -18,6 +18,14 @@ The tables:
 
 **Special Processing**
 * Only one record is allowed to be created on this table. (error message displayed if create 
+
+### Error Message Table 
+So that the error message text is flexible the error messages will be stored on a table. When displayed to the screen both an error number and a message will be displayed.
+**Columns**
+* ID
+* Company
+* Message Text
+* Error/Warning
 
 ### Company Configuration Table (A user would belong to 1 or more company allow data segregation), 
 
@@ -32,12 +40,7 @@ The tables:
 ### Custom list configuration Table
 (dependant on company, active from to), field configuration (for a different company, scheme have different validation rules)
 
-### Error Message Table 
-**Columns**
-* ID
-* Company
-* Message Text
-* Error/Warning
+
 
 ### Field configuration Table
 
