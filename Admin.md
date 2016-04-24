@@ -37,12 +37,30 @@ Data segregation is required within the system and should be built from the begi
 (dependent on company, active from to), field configuration (for a different company, scheme have different validation rules)
 
 ### Field configuration Table
+* ID - The ID of the row (value generated)
+* FieldID - the ID of the field provided by developers to reference where table appears on which screen.
+* FieldName
+* SortID - numeric value details in which order the rows should be read in
+* ActiveFrom
+* ActiveTo
+* CompanyID
+* Field Label (how is the table described on the screen)
+* Tool Tip (multi line text box) (information provided when clicking help)
+* Hidden - boolean (is the table hidden from the user?)
+* Default - default value
+* Mandatory - boolean value
+* CustomListID - if the field is a drop down list the reference of the CustomListID which will contain the drop down values.
+* Cross validation/complex validation - how? store bit of code against record..
 
 ### Table configuration Table
 The rows on the table will be created 
-* ID
-* Company
+* ID - The ID of the row
+* TableID - the ID of the table provided by developers to reference where table appears on which screen.
 * Table Name
+* SortID - numeric value details in which order the rows should be read in
+* ActiveFrom - date when row becomes valid
+* ActiveTo - date when row becomes invalid
+* CompanyID
 * Table Label (how is the table described on the screen)
 * Tool Tip (multi line text box) (information provided when clicking help)
 * Hidden - boolean (is the table hidden from the user)
