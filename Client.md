@@ -23,3 +23,5 @@ Filter to show notes of client, quote, both.
 #####Optional functionaility
 * Merge clients
 * Self employed (combination of individual and company)
+
+Client relationships - join two clients together
