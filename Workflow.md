@@ -1,3 +1,13 @@
-Workflow links to client quote.
 
-Date complete, activity type, description.
+Attributes of task:
+Date completed, activity type, description. Status, deadline, priority, date to action (diary date)
+Link to client quote policy muw claim
+Assign to user or team
+
+Workflow tasks - piece of work to be done
+
+Workflow type - definition of particular activity, contains at least one step
+Workflow status - status of a workflow task, for each process defines the available statuses
+Workflow steps - transitions in a workflow process 
+Workflow rules - a step may trigger a rule, this runs a piece of code to decide next status
+Workflow actions - a step may trigger an action, actions trigger a user action to be performed, e.g. Quote updated or another workflow task to be generated.
