@@ -1,4 +1,4 @@
-Assume the system is always open in a full desktop screen.
+Assume the system is always open in a full desktop screen. We can pick our chosen browser to access the system.
 
 After logging on - first screen to be displayed will be the search screen:
 * [Search Function](https://github.com/timoxman/Insurance-Info/wiki/search) - allow you to find records in the system
@@ -31,3 +31,7 @@ Where a table is displayed the same functionality is always available. A table w
 * Tables may contain further future functionality in future
   * (future functionality) - remember filter and sort options for each user
   * (future functionality) - order/add/remove columns from table, choices remembered for each user.
+
+## fields
+Fields entered by users on the maIn data capture screen will have standard functionality 
+* the behaviour of the screens will behave as per the configuration data (see admin section)
