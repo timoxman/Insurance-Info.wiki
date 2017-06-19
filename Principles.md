@@ -1,6 +1,6 @@
 The system needs to have a couple of USP's. (There is other software out there, which we need to beat in some areas)
 
-####How is it going to be different and better than the rest?
+#### How is it going to be different and better than the rest?
 
 * Built in new tech (RoRails, Angular etc) - light, quick, functionally rich easy to test!
 * Simple but lots of functionality
@@ -18,6 +18,8 @@ The system needs to have a couple of USP's. (There is other software out there, 
 * Hosted on the cloud (SaaS)- easy implementation, low start up costs for adoption.
 * Micro-services, meta-programming - how do these techniques assist us?
 
-#### How's it not going to be better
+#### How's it not going to be better (compromises to be made)
 * Its not going to be the most functionally rich application
+** it does what it needs to do but no more
 * It's not going to be hosted locally
+** available only as a cloud hosted solution
