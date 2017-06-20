@@ -3,9 +3,9 @@ Client segregation - between different trading entities
 Create client
 * Company/Individual
 * Title, Name, address*, telephone*
-* Role (controls data capture) - some added automatically
+* ClientRole (controls data capture) - some added automatically
 * status eg
-* Attribute: VIP, bad payer, staff
+** Attributes: VIP, bad payer, staff
 * relationships between clients - intercompany relationships, add individual contacts to companies
 * Notes - text added (viewed on all polices) store text, who entered when, starred notes. (appear first)
 
