@@ -27,11 +27,12 @@ So that the error message text is flexible the error messages will be stored on 
 * Message Text
 * Error/Warning
 
-### Company Configuration Table 
+### Company Configuration Table (administration company)
 Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
 **Columns**
 * ID (not 0)
 * Company Name 
+* Currency
 
 ### Custom list configuration Table
 (dependent on company, active from to), field configuration (for a different company, scheme have different validation rules)
