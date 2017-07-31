@@ -25,3 +25,5 @@ Filter to show notes of client, quote, both.
 * Self employed (combination of individual and company)
 
 Client relationships - join two clients together
+
+* 
