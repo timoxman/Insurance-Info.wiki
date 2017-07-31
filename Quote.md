@@ -1,0 +1,1 @@
+GIP rated on Salary and not on benefit
