@@ -1,1 +1,5 @@
+Group Quotes by an Opportunity or Engagement
+
+Quote should attach client with role of broker -twice - one for admin one for commission payments
+
 GIP rated on Salary and not on benefit
