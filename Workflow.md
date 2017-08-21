@@ -11,3 +11,7 @@ Workflow status - status of a workflow task, for each process defines the availa
 Workflow steps - transitions in a workflow process 
 Workflow rules - a step may trigger a rule, this runs a piece of code to decide next status
 Workflow actions - a step may trigger an action, actions trigger a user action to be performed, e.g. Quote updated or another workflow task to be generated.
+
+Workflow step - decision, note. Shows transition
+
+On the fly send a process off to another person for comment and then bring it back to the standard process.
