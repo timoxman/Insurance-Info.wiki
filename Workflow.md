@@ -15,3 +15,4 @@ Workflow actions - a step may trigger an action, actions trigger a user action t
 Workflow step - decision, note. Shows transition
 
 On the fly send a process off to another person for comment and then bring it back to the standard process.
+
