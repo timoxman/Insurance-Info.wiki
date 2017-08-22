@@ -1,7 +1,7 @@
 
 Attributes of task:
 Date completed, activity type, description. Status, deadline, priority, date to action (diary date)
-Link to client quote policy muw claim
+Link to : client quote policy muw claim, assignment 
 Assign to user or team
 
 Workflow tasks - piece of work to be done
