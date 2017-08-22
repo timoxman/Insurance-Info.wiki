@@ -10,7 +10,7 @@ Workflow type - definition of particular activity, contains at least one step
 
 Workflow status - status of a workflow task, for each process defines the available statuses
 
-Workflow steps - transitions in a workflow process, user or automated(do something, validate something)
+Workflow steps - transitions in a workflow process, user (screen needed to carry out task, who can do task) or automated(do something, validate something)
 
 Workflow rules - a step may trigger a rule, this runs a piece of code to decide next status
 
