@@ -19,5 +19,7 @@ updated or another workflow task to be generated.
 
 Workflow step - decision, note. Shows transition
 
+Each instance of a task has a dynamic list of information stored about the task, picked up from system.
+
 On the fly send a process off to another person for comment and then bring it back to the standard process.
 
