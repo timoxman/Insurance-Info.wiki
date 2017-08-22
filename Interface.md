@@ -30,6 +30,8 @@ Where a table is displayed the same functionality is always available. A table w
   * Options available maybe limited by security
 * Tables may contain further future functionality in future
   * (future functionality) - remember filter and sort options for each user
+** filter with empty row
+** click on title to sort, click again to sort descending.
   * (future functionality) - order/add/remove columns from table, choices remembered for each user.
 
 ## fields
