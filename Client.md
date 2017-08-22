@@ -12,6 +12,9 @@ Create client
 Amend Client
 * Keep history
 
+Perform aml check - workflow..?
+*intercae into 3rd party soution
+
 View
 * Ability to view all of a customers quotes and policies in one place
   * (Customer record stored, and then additional records for each piece of cover, new versions of cover record written for each amendment)
