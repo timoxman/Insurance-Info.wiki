@@ -1,6 +1,6 @@
 
 Attributes of task:
-Date completed, activity type, description. Status, deadline, priority, date to action (diary date)
+Date completed, activity type, description. Status(started, in progresss), deadline, priority, date to action (diary date)
 Link to : client quote policy muw claim, assignment 
 Assign to user or team
 
