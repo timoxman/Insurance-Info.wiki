@@ -4,7 +4,7 @@ Date completed, activity type, description. Status, deadline, priority, date to 
 Link to : client quote policy muw claim, assignment 
 Assign to user or team
 
-Workflow tasks - piece of work to be done
+Workflow tasks - piece of work to be done.. created manually or triggered from time or process occurring.
 
 Workflow type - definition of particular activity, contains at least one step
 
