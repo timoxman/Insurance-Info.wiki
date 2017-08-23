@@ -17,5 +17,5 @@ Functions
   * close claim
   * reopen claim
 * Amend claim financials 
-* Make payments
+* Make payments and expense payments
 * Collect recoveries
