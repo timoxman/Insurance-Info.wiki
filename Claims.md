@@ -1,4 +1,7 @@
 First Notification of Loss
+
+* pull info from the policy at the time of loss..
+
 * question set determined by product
 * Notes
 * Catastrophe functionaility (join claims together so they can be reported together) 
