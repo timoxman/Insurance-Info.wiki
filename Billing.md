@@ -1,5 +1,6 @@
 ####Interfaces
 * Ability to Interface to general ledger (GL)
+  * output file
 
 ####DD and BACS collections
 * Ability to create file of required dd payments.
@@ -23,4 +24,5 @@
 * Direct credit process to pay customer
 
 ####CREDIT CONTROL
-money in, premium required = matching...=> credit control
+money in, receipt for money in is recorded - automated from load of bank statement.
+ , premium required = matching...=> credit control
