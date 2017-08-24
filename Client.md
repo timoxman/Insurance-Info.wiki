@@ -8,7 +8,7 @@ Create client
 * status eg
 ** Attributes: VIP, bad payer, staff
 * relationships between clients - intercompany relationships, add individual contacts to companies
-* Notes - text added (viewed on all polices) store text, who entered when, starred notes. (appear first)
+* Notes - text added (viewed on all polices) store text, who entered when, starred notes. (appear first) push to portal?
 
 Amend Client
 * Keep history
