@@ -10,16 +10,17 @@ The system needs to have a couple of USP's. (There is other software out there, 
 * Easy to configure, allow the system to be adapted for different opportunities.
 * Allow configuration/Implementation process to be run in agile way
 * UI Looks absolutely stunning, new professional corporate and 'brand-able'
-  * Smoking fields, moving buttons, lots of help, embedded documentation.
+  * Smoking fields, moving buttons, lots of embedded help, embedded documentation.
 * Templated core products that can be manipulated - (cf. product agnostic)
   * a set of core products with specific data capture, user flow are provided these provide the basis for products which are built which support the application.
 * Lightweight - not much code written, make it adaptable and easy to maintain, use the best frameworks
 * Built to be implemented - system generates documentation, deals with change control and promotions of configuration.  Use the system to build the system.
 * Hosted on the cloud (SaaS)- easy implementation, low start up costs for adoption.
-* Micro-services, meta-programming - how do these techniques assist us?
+* Micro-services, meta-programming - how do we use these techniques assist us?
 
 #### How's it not going to be better (compromises to be made)
 * Its not going to be the most functionally rich application
 ** it does what it needs to do but no more
 * It's not going to be hosted locally
 ** available only as a cloud hosted solution
+* Limited Multi language and multi currency support
