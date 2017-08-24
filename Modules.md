@@ -20,11 +20,20 @@ Functions include: list your activities to complete, view activity, action activ
 ### Administration.
 A key attribute of the system is the need for it to be configurable & flexible, the listed configuration would allow he system to work differently for different companies or products or schemes etc. Company Configuration (A user would belong to 1 or more company to allow data segregation), Product Configuration, Coverage Configuration, (eg. GIP,Life, DISP) scheme configuration (allow different rates), custom list configuration (dependent on company, active from to), field configuration (for a different company, scheme have different validation rules), User Admin (create users), Security Role (allows you to do something within a particular company), Client Role (eg.group risk policyholder, broker)
 
-### Quotation
+### User.
+Access to the system should be controlled by Username(email) Password entry. Integration with AD. Users have roles allowing them to have access to different functionality and view different types of data(security), Users belong to companies and are attached to clients controlling the data that they can see (Data segregation) Administration function controls the creation of user accounts.
+
+### Quotation.
 flow of data capture screens depending on Product, further defined by Coverage and scheme. Ability attach a broker and client (insured), ability to load a set of members, Pass data to rating engine (Excel sheet?), generate referrals, terms adn condifitions and premium.
 Would include functions to create, copy and search for quotes. List quotes (filter) save chronological notes about quote (look like text messages), send emails.
 Part of quote creation is loading a list of member data from spreadsheet, reconcile on further loads of data. (see seperate function)
 Quote would have status ( incomplete, complete, no quote, on risk) 
+
+### Rating
+take as input a set of data and return a rate and premium (set of) and a set of referrals (set of things to consider before moving forward.
+
+### Member Upload and cleansing. (EB Only)
+Ability to upload a spreadsheet of member data of multiple formats, module should identify header and from past experience map given columns to a set of standard columns to allow the data to be uploaded into system in a standard format. Ability to add default data if a column of data is not provided. Allow data to be mapped from one value to another (again learning from experience eg. Y-> Yes or M-> Male)
 
 ### Reporting
 report on workflow and quotes completed. Ability to extract data into a SQLserver external database. Requirements will grow as further sections of the system are built.
@@ -54,6 +63,8 @@ Make single/multiple/reoccurring payments on a claim
 Record a status of a claim: Notified, Pre-validation, open, accepted for payment, closed
 
 ### (future enhancement) Bordeaux Management (non EB)
+A different bit of functionality solving a bit of a different problem.
+See: https://github.com/timoxman/Insurance-Info/wiki/BdxMgmnt
 
 ### (optional future enhancement) Complaints
 Ability to record a complaint which has been received by a client, maybe associated to a policy. Record progress of resolving the complaint and notify when dealing in future with client that a complaint was previously raised.
