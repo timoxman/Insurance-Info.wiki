@@ -1,4 +1,5 @@
 Client segregation - between different trading entities
+Lock clients for edit.
 
 Create client
 * Company/Individual
