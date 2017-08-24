@@ -1,3 +1,5 @@
+We have a specific opportunity to build a solution for a particular type of insurance company selling employee benefits, the details of this opportunity are provided below:
+
 ### An Insurance company pays for death in service benefits.
 If you work for a larger company eg. Microsoft, as well as getting paid a salary for your work you'll get other employee benefits, things like life insurance. This might be described on your contract that if while employed by Microsoft and you die, you will get a death in service benefit of say 4 times your salary. This money would be paid to your estate on your death. Microsoft doesn't pay this death in service benefit themselves, instead they will take out a 'group life' employee benefits insurance policy with an insurance company to cover the liability in case anyone dies.
 ### Chain of parties pass information: Company > Broker > Insurance company
