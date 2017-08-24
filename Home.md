@@ -1,6 +1,7 @@
 Welcome to the Insurance-Info wiki!
 
-#### Contents - the below pages give some rather generic information to provide an introduction to the idea and some principles to follow.:
+### General Contents
+The below pages give some rather generic information to provide an introduction to the idea and some principles to follow.:
 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
@@ -14,6 +15,7 @@ Welcome to the Insurance-Info wiki!
 
 #### [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface) - details of the interface to be built
 
+### Modules
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
 * It is considered that each module could be specified and built separately (if built in the correct order)
  * This would limit the overhead of the design work up front and allow us to get on with something.
