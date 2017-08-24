@@ -22,7 +22,6 @@ Further details of each component are provided below:
 1. [Administration](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 2. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
 3. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
-
 4. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
 5. [Member Upload & Cleansing](https://github.com/timoxman/Insurance-Info/wiki/MemberUpload) - EB only
 6. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
