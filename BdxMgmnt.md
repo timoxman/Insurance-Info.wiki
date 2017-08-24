@@ -17,3 +17,4 @@ Competitors:
 * Knowledge Center
 * Total Objects - binder cloud
 * Catex - Pivot Point 2.0
+* Charles Taylor - Tide
