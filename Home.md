@@ -10,7 +10,7 @@ Contents:
 * [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
 * [Glossary](https://github.com/timoxman/Insurance-Info/wiki/Glossary) 
 
-#### [EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/Employee-Benefits-Opportunity) - an introduction to the initial problem we wish to solve.
+#### [EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/Employee-Benefits-Opportunity) - We have an opportunity to build a piece of software for a particular type of insurance company, this page provides an overview of the specific insurance company we could supply software to.
 
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - overview of system components
 
