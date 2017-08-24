@@ -12,6 +12,7 @@ Agreement for developers - needed
 * Do we need two free sales - get at more knowledge? 
 * Partner with another integrator to give us gravitas
 * Payment on delivery.
+* How do we make an MVP - we will need to sell the finished product not a half arsed piece of vapourware
 
 ### Other notes
 
