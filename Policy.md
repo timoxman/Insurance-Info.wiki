@@ -2,6 +2,8 @@ Quote and buy, or buy only
 
 multi section
 
+Store data GDPR compliant
+
 Templated sections/products (should be versioned)
 * Motor
 * Fleet
@@ -9,7 +11,7 @@ Templated sections/products (should be versioned)
 * Travel
 * Household
 
-####Quote (QT)
+#### Quote (QT)
 * Ability to generate new quote, 
   * validation (customer not reached maximum cover), 
   * rating / interface to spreadsheet.
@@ -19,7 +21,7 @@ Templated sections/products (should be versioned)
 * Ability to Interface to thunderhead to generate documentation.
 
 
-####New business (NB)
+#### New business (NB)
 * Enter customer data - client, policy and billing data (validation of bank account information (bank Val?))
   * Receive data from other sources eg. aggregators
 * IPT calculations at section/transactional level
@@ -35,13 +37,14 @@ Templated sections/products (should be versioned)
 * Ability to change rating factors - rating to be applied, new pro-rata rate generated.
 * Ability to change cover type (level term, increasing) - rate changes applied
 
-####Cancelations
+#### Cancellations
 * Ability to set policy status to canceled, store reason code.
 * Ability to process commission clawbacks
 
-####Renewals
+#### Renewals
+Rate guarantee Expiry after 2 years
 
-####Lapse
+#### Lapse
 
-####Reinstatement
+#### Reinstatement
 * Functionality to cope with cancelation in error and reinstatements
