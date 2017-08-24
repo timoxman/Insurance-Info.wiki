@@ -14,12 +14,12 @@ Amend Client
 * Keep history
 
 Perform aml check - workflow..?
-*intercae into 3rd party soution
+*interface into 3rd party solution
 
 View
 * Ability to view all of a customers quotes and policies in one place
   * (Customer record stored, and then additional records for each piece of cover, new versions of cover record written for each amendment)
-* Ability to interface to thunderhead (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section) to retrieve prior documentation.
+* Ability to interface to Thunderhead/Inspire (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section) to retrieve prior documentation.
 
 add Notes - look like text messages, store message, type of message, who when. Cant edit.
 Filter to show notes of client, quote, both.
