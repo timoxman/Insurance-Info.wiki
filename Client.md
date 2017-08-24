@@ -10,11 +10,12 @@ Lock clients for edit.
 * relationships between clients - intercompany relationships, add individual contacts to companies
 * Notes - text added (viewed on all polices) store text, who entered when, starred notes. (appear first) push to portal?
 
+#### Perform aml check - workflow..?
+* interface into 3rd party solution (Factiva, Dun & BradSheet)
+* Return a set of data which is stored
+
 ### Amend Client
 * Keep history
-
-#### Perform aml check - workflow..?
-*interface into 3rd party solution
 
 ### View
 * Ability to view all of a customers quotes and policies in one place
@@ -22,7 +23,7 @@ Lock clients for edit.
 * Ability to interface to Thunderhead/Inspire (see [Documentation](https://github.com/timoxman/Insurance-Info/wiki/documentation) section) to retrieve prior documentation.
 
 ### Add Notes
-* Standard Notes functionality in system.
+* Standard [Notes] functionality in system.
 * Look like text messages, store message, type of message, who when. Cant edit.
 Filter to show notes of client, quote, both. push to portal.
 
