@@ -20,8 +20,8 @@ The system needs to have a couple of USP's. (There is other software out there, 
 
 #### How's it not going to be better (compromises to be made)
 * Its not going to be the most functionally rich application
-** it does what it needs to do but no more
+  * it does what it needs to do but no more
 * It's not going to be hosted locally
-** available only as a cloud hosted solution
+  * available only as a cloud hosted solution
 * It only needs to work on 1 browser (specified)
 * Limited Multi language and multi currency support
