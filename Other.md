@@ -18,6 +18,7 @@ Agreement for developers - needed
 
 [letter](https://github.com/timoxman/Insurance-Info/wiki/letter) - to send to developers
 [opportunity](https://github.com/timoxman/Insurance-Info/wiki/opportunity) - intro to Makers
+[GDPR]https://github.com/timoxman/Insurance-Info/wiki/GDPR
 
 ### Uk developers
 * Aliants
