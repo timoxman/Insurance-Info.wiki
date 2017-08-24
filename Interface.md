@@ -15,6 +15,7 @@ Assume the system is always open in a full desktop screen. A chosen browser shou
 ### Home Page
 After logging on - first screen to be displayed will be the search screen:
 * [Search Function](https://github.com/timoxman/Insurance-Info/wiki/search) - allow you to find records in the system
+
 or
 * List of workflow Tasks assigned to you or your team. - items of work to be completed.
 *(future enhancement) control first screen displayed to each user via configuration of user record.
