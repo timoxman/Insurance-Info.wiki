@@ -8,8 +8,8 @@ There are many suppliers out there including
 * Salmon
 * Websure
 * Moore Stephens - Rulebook
-* Quindell - Ice Policy
-** hubio (Telematics provider)
+* Watchstone/Quindell - Ice Policy
+  * Hubio (Telematics provider)
 * Guidewire - Insurance Suite
 * DXC
 ** Xuber 
