@@ -1,7 +1,11 @@
 The system is made up of several modules, each module controls the functions available to manipulate a particular entity, and the way that entity interacts with other entities within the system.
 
-* Each module should have some independence in its design - allow them to be designed and built separately
-* But they also will be closely linked to each other.
+* Each module should have some independence in its design - allow them to be designed and built separately, 
+  * This would limit the overhead of the design work up front and allow us to get on with the development of something.
+  * Allow multiple streams of work. (some things need to be built in the correct order)
+* Although independent they also will be closely linked to each other.
+* For the initial delivery it is considered that not all of the modules need to be built, the detail of modules required are detailed in the above page.
+
 
 ### Client
 CRM system for managing clients in the system, these clients maybe individuals or companies. Clients could be the insured, a service provider, a third party in a claim. Or broker(maybe separate type of entity for these)
