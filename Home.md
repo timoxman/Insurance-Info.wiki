@@ -27,15 +27,12 @@ Further details of each component are provided below:
 5. [Member Upload & Cleansing](https://github.com/timoxman/Insurance-Info/wiki/MemberUpload) - EB only
 6. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
 7. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
-
 8. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
 9. [Document Management System](https://github.com/timoxman/Insurance-Info/wiki/DMS)
 10. [Document Creation](https://github.com/timoxman/Insurance-Info/wiki/DocumentCreation)
-
 11. [Medical Underwriting](https://github.com/timoxman/Insurance-Info/wiki/MedicalUnderwriting) - EB only
 12. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
 13. [Billing and finance](https://github.com/timoxman/Insurance-Info/wiki/Billing)
 14. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
 15. [Complaints](https://github.com/timoxman/Insurance-Info/wiki/Complaints)
-
 16. [Bordeaux Management](https://github.com/timoxman/Insurance-Info/wiki/BdxMgmnt)
