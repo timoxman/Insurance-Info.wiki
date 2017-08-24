@@ -1,4 +1,7 @@
-The system is made up of several modules, each module controls the functions available to manipulate a particular entity, and the way that entity interacts with other entities within the system
+The system is made up of several modules, each module controls the functions available to manipulate a particular entity, and the way that entity interacts with other entities within the system.
+
+* Each module should have some independnace in its design - allow them to be designed and built separately
+* But they also will be closely linked to each other.
 
 ### Client
 CRM system for managing clients in the system, these clients maybe individuals or companies. Clients could be the insured, a service provider, a third party in a claim. Or broker(maybe separate type of entity for these)
