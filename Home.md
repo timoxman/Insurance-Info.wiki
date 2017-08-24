@@ -19,6 +19,7 @@ The below pages give some rather generic information to provide an introduction 
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
 * It is considered that each module could be specified and built separately (if built in the correct order)
  * This would limit the overhead of the design work up front and allow us to get on with something.
+ * For the initial delivery it is considered that not all of the modules need to be built, the detail of modules required are detailed in the above page.
 
 Further details of each component are provided below:
 
