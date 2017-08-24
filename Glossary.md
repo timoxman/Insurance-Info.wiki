@@ -9,3 +9,6 @@
 * SaaS https://en.wikipedia.org/wiki/Software_as_a_service 
 * USP – unique selling point, the idea that any product sold, (from cars to food to software) must have something unique which makes it better than the competition and gives a compelling reason why it would be purchased above any other competing product.
 * ETL – extract transform and load.. process of moving data from one system to another
+* EB - Employee Benefits, sometims called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or therr families.
+* Member - an employee of an organisation
+* Voluntary Benefits - member chosen, administered and paid for benefit.
