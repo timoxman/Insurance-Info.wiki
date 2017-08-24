@@ -1,6 +1,6 @@
 Welcome to the Insurance-Info wiki!
 
-#### Contents:
+#### Contents - the below pages give some rather generic information to provide an introduction to the idea and some principles to follow.:
 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
