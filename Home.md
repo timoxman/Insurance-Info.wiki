@@ -12,11 +12,13 @@ Welcome to the Insurance-Info wiki!
 
 #### [EB Introduction](https://github.com/timoxman/Insurance-Info/wiki/Employee-Benefits-Opportunity) - We have an opportunity to build a piece of software for a particular type of insurance company, this page provides an overview of the specific insurance company we could supply software to.
 
+### [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface) - details of the interface to be built
+
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
 * It is considered that each module could be specified and built separately (if built in the correct order)
  * This would limit the overhead of the design work up front and allow us to get on with something.
 
-[Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface)
+Further details of each component are provided below:
 
 1. [Administration](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 2. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
