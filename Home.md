@@ -20,18 +20,22 @@ The below pages give some rather generic information to provide an introduction 
 
 Further details of each component are provided below:
 1. [Administration](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
-2. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
-3. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
-4. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
-5. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
-6. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
-7. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
+2. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
+3. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
+
+4. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
+5. [Member Upload & Cleansing](https://github.com/timoxman/Insurance-Info/wiki/MemberUpload) - EB only
+6. [Quote](https://github.com/timoxman/Insurance-Info/wiki/Quote) 
+7. [Rating](https://github.com/timoxman/Insurance-Info/wiki/Rating)
+
 8. [Reporting](https://github.com/timoxman/Insurance-Info/wiki/Reporting)
-9. [Billing and finance](https://github.com/timoxman/Insurance-Info/wiki/Billing)
-10. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
-11. [Complaints](https://github.com/timoxman/Insurance-Info/wiki/Complaints)
-12. [Document Creation](https://github.com/timoxman/Insurance-Info/wiki/DocumentCreation)
-13. [Document Management System](https://github.com/timoxman/Insurance-Info/wiki/DMS)
-14. [Bordeaux Management](https://github.com/timoxman/Insurance-Info/wiki/BdxMgmnt)
-15. [Medical Underwriting](https://github.com/timoxman/Insurance-Info/wiki/MedicalUnderwriting) - EB only
-16. [Member Upload & Cleansing](https://github.com/timoxman/Insurance-Info/wiki/MemberUpload) - EB only
+9. [Document Management System](https://github.com/timoxman/Insurance-Info/wiki/DMS)
+10. [Document Creation](https://github.com/timoxman/Insurance-Info/wiki/DocumentCreation)
+
+11. [Medical Underwriting](https://github.com/timoxman/Insurance-Info/wiki/MedicalUnderwriting) - EB only
+12. [Policy](https://github.com/timoxman/Insurance-Info/wiki/Policy) 
+13. [Billing and finance](https://github.com/timoxman/Insurance-Info/wiki/Billing)
+14. [Claims](https://github.com/timoxman/Insurance-Info/wiki/Claims) 
+15. [Complaints](https://github.com/timoxman/Insurance-Info/wiki/Complaints)
+
+16. [Bordeaux Management](https://github.com/timoxman/Insurance-Info/wiki/BdxMgmnt)
