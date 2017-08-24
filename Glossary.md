@@ -6,6 +6,6 @@
 * Broker
 * Policyholder
 * Insurance company/MGA
-* [SaaS] https://en.wikipedia.org/wiki/Software_as_a_service 
+* SaaS https://en.wikipedia.org/wiki/Software_as_a_service 
 * USP – unique selling point, the idea that any product sold, (from cars to food to software) must have something unique which makes it better than the competition and gives a compelling reason why it would be purchased above any other competing product.
 * ETL – extract transform and load.. process of moving data from one system to another
