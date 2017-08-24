@@ -1,6 +1,6 @@
 Welcome to the Insurance-Info wiki!
 
-Contents:
+#### Contents:
 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
