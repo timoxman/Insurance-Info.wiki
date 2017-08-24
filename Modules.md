@@ -38,8 +38,8 @@ Ability to upload a spreadsheet of member data of multiple formats, module shoul
 ### Reporting
 report on workflow and quotes completed. Ability to extract data into a SQLserver external database. Requirements will grow as further sections of the system are built.
 
-###Documentation Creation
-Produce xml to interface into a DPS to create letters, quotation documents, emails etc.
+### Documentation Creation
+Produce xml to interface into a DPS (Document Production System) to create outgoing comunications: letters, quotation documents, emails etc.
 
 ### Document Management solution
 Build something intergrated?
