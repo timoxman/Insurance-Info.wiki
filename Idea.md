@@ -1,6 +1,6 @@
 Build a Policy administration System (PAS)
 
-This is a system which allows you to run your own insurance company, recording details of the insurance company's clients, the policies that they write and the claims made against those polices.
+This is a system which allows you to run your own insurance company, recording details of the insurance company's clients, the policies that they write and the claims made against those polices. Then deals with the billing and collections, to allow you to control financial comings and goings.
 
 There are many suppliers out there including
 * Sapiens IDIT
@@ -9,14 +9,16 @@ There are many suppliers out there including
 * Websure
 * Moore Stephens - Rulebook
 * Quindell - Ice Policy
+** hubio (Telematics provider)
 * Guidewire - Insurance Suite
-* CSC
-** Xuber - 
+* DXC
+** Xuber 
 * Accenture/Duck Creek - suite
 * SSP - Pure/Select Insurance
 * Majesco
+* Fadata
 * Target (ex Harlosh)
-* hubio (Telematics provider)
+
 
 Some old tech, some new, most new stuff is written in Java, C or MS stack. They don't look that nice. Very expensive, hard to configure hard and expensive to install and expand with new functionality.
 
