@@ -1,6 +1,6 @@
 The system is made up of several modules, each module controls the functions available to manipulate a particular entity, and the way that entity interacts with other entities within the system.
 
-* Each module should have some independnace in its design - allow them to be designed and built separately
+* Each module should have some independence in its design - allow them to be designed and built separately
 * But they also will be closely linked to each other.
 
 ### Client
