@@ -5,8 +5,8 @@ General Things to think about.
 * dates to store against transaction
   * Transaction date - when the date change made
   * Effective date - date when the change was effective (used in claim validation)
-  * Billing Date - date at which you calculate amount of premium due.
-  * Costing Date - date at which premium due becomes due.
+  * Billing Date - date at which you calculate amount of premium due. (used to calculate amount of premium due)
+  * Costing Date - date at which premium due becomes due. (used to calculate accounts records)
 
 
 Templated sections/products (should be versioned)
