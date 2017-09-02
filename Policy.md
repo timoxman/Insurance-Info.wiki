@@ -1,8 +1,13 @@
-Quote and buy, or buy only
+General Things to think about.
+* Quote and buy, or buy only
+* multi section/Item/Insured Object
+* Store data GDPR compliant
+* dates to store against transaction
+  * Transaction date - when the date change made
+  * Effective date - date when the change was effective (used in claim validation)
+  * Billing Date - date at which you calculate amount of premium due.
+  * Costing Date - date at which premium due becomes due.
 
-multi section
-
-Store data GDPR compliant
 
 Templated sections/products (should be versioned)
 * Motor
