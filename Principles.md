@@ -3,6 +3,9 @@ The system needs to have a couple of USP's. (There is other software out there, 
 #### How is it going to be different and better than the rest?
 
 * Built in new tech (RoRails, Angular etc) - light, quick, functionally rich easy to test!
+  * Is RAILS dead? 
+  * Is a stufy old conservative insurance company going to buy a RAILS app over .NET/JAVA
+  * Is RAILS secure enough? 
 * Simple but lots of functionality
   * Ability to store and report on lots of data
   * flexibility to set system up in different ways 
