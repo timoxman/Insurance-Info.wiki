@@ -4,6 +4,7 @@ Assume the system is always open in a full desktop screen. A chosen browser shou
 * Branded Page welcomes you to the system
 * Security controls access to the system
 * Enter Username(email address) and password
+* Remember Username and password
 * Pre-defined users have access to system, only if you have already been granted access to the system can you add a further user to the system
 * Standard log on functionality, forgot password functionality (emails a one time link), password expires within a month etc.
 * When Password entered need to monitor strength of password entered, ensure it passes threshold.
@@ -26,7 +27,9 @@ Every screen should have a standard look and feel, it will contain areas of the 
 * Once logged on all screen look the same. (see ppt presentation)
 * Main Menu that can appear and hides - appears on left hand side/top.
 * Recent - Last quotes/clients touched - list last (say) 10 quotes which have been accessed by user. Allow user to go back quickly to them
-*Summary Panel - display a standard set of summary info about each client/quote/policy when you have selected and are performing any action on that entity.
+* Summary Panel
+  * User logged on, date time, environment name eg. Dev,Test, Live
+  * display a standard set of summary info about each client/quote/policy when you have selected and are performing any action on that entity.
 * (future enhancement) Navigation panel to allow you to move around related clients/policies claims.. tree structure?
 * Main Panel - Large pane to allow data entry, viewing records and to display reports
   * Contains breadcrumb when screen is part of a larger flow of screens
