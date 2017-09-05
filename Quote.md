@@ -9,3 +9,5 @@ GIP rated on Salary and not on benefit
 Valid until date.
 
 Billing - no of patents, due, no of payments
+
+See seperate spreadsheet
