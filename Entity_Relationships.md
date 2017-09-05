@@ -4,7 +4,7 @@ Client - User
 
 Engagement
 Quote - Policy
-Insured Object
+Insured Object/Item
 Cover
 
 Claim
