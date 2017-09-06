@@ -9,6 +9,8 @@ Users can be grouped within one of three groups: (defined by the user role)
 What they can see will be defined by their company and user role, the actions that they can perform will be defined by their security roles.
 In time (Future enhancement) different screens will be available depending on your user role. 
 
+User Security: Tidy Up section [Security](https://github.com/timoxman/Insurance-Info/wiki/Security) 
+
 ### User Access
 * Pre-defined users have access to system, only if you have already been granted access to the system can you add a further user to the system
 * Password expires after 30 days.
