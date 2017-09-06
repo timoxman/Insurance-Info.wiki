@@ -1,8 +1,3 @@
-## Extra Notes - shouldn't be here:
-
-Group quotes by engagements
-Have a push to portal flag
-
 ## Introduction
 
 Administration. - a key attribute of the system is the need for it to be flexible and configurable, the administration module of the system allows this to be possible. The flexibility of the system is controlled by a number of configuration tables. When set up the listed configuration would allow the client and quote parts of the system to work differently for different companies or products or schemes etc. providing the required flexibility.
