@@ -11,7 +11,7 @@ In terms of functionality this part of the system is very simple. This part of t
 Each table below should be available from its own sub menu option, below the Administration menu.
 
 ## The tables:
-Listed here are just the generic Administration Tables, admin tables relating to particular sub systems are contained within those subsystems
+Listed here are just the generic Administration Tables, admin tables relating to particular modules are contained within those subsystems
 
 ### Environment Configuration Table
 
