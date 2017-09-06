@@ -27,6 +27,8 @@ In time (Future enhancement) different screens will be available depending on yo
   * Action: View own User record (including security roles)
   * Action: Change Password
 
+## Screen
+
 ### Forgotten Password Link / User Password Expired / Change Password Screen
 * Screen access gained either via one time link emailed to a forgetful user or on logging in once user password record has expired.
 * Allows user to enter and reenter a new password
@@ -66,6 +68,7 @@ In time (Future enhancement) different screens will be available depending on yo
 
 
 ## Admin tables
+Admin tables to control configurable functions within User subsystem
 
 ### Security Role (Table)
 Security Roles define what actions a user can carry out, this maybe the ability to create, amend, delete or view an entity or carry out a process eg. Create Quote, copy quote etc. 
