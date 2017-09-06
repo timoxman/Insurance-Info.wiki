@@ -1,18 +1,89 @@
-3 user groups with different functionality (different screens and func when logged on)
-* insured
-* broker
-* Insurer
+Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a role of type User. Each user has security roles these roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and SubCompany) If they do not have a subcompany set they can see all data for all subcompanies below that company. 
 
+Users can be grouped within one of three groups: (defined by the user role)
+* Insured ( employees of the insurance company) - can see all data within their Company/SubCompany
+* Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
+* Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
+What they can see will be defined by their company and user role, the actions that they can perform will be defined by their security roles.
+In time (Future enhancement) different screens will be available depending on your user role. 
 
-User can have role(s) define what they can do.
-User is part of one or many teams- for mi purpose
+### Logging On
+* Security controls access to the system
+* Enter Username(email address) and password to enter the system
+* Remember Username and password - checkbox
+* Forgotten Password Link.
+  * Emails a one time link to the user, link expires after 24hrs.
+* Standard log on functionality
 
-User - can log on 
-* save password
+### User Access
+* Pre-defined users have access to system, only if you have already been granted access to the system can you add a further user to the system
+* Password expires after 30 days.
+* When Password entered need to monitor strength of password entered, ensure it passes threshold.
 
-Once logged on
-* display username of person logged on
-* Change password
+### Home Page - User Functionality (Process)
+* From Home page User can
+  * View: Username (email address)
+  * Action: Log out
+  * Action: View own User record (including security roles)
+  * Action: Change Password
+
+### Forgotten Password Link / User Password Expired / Change Password Screen
+* Screen access gained either via one time link emailed to a forgetful user or on logging in once user password record has expired.
+* Allows user to enter and reenter a new password
   * strength of password described.
+* Page thanks them for entering the password again, takes user to home page to allow them to process in system
 
-Password expires after 30 days
+### User Create (Process & Screens)
+* Allow user to search for an existing client, or enter a new client.
+* Client selected or client created gains a role of 'User'
+  * Client has a company of the user creating the client
+  * Client has a subcCompany - if the user creating the client has no SubCompany any SubCompany below the company can be selected, otherwise the SubCompany is entered with the same value as the SubCompany of the user creating the client record.
+* User information captured: (other info captured as part of client record)
+  * User Company - matches client.company
+  * User SubCompany - matches client.subcompany
+  * Password
+    * strength of password described.
+  * Active User - Yes/No
+  * Security Roles
+  * team - (captured for MI purposes)
+  * LastUpdated - Date/Time
+  * CreatedBy - UserID
+
+
+### User List Screen (and search)
+* A table of users is displayed (paginated)
+* List can be sorted or filtered to allow you to search for a user.
+* Actions on each user: View User, Amend User
+
+### User View Screen
+* Screen allows you to view user
+* Action on screen: Back to list of users, Amend User
+
+### User Amend Screen
+* Screen allows user to amend user record and associated client record.
+* password is not displayed but can be re-entered.
+* Actions on screen: cancel updates, save update (validates info, saves new version of client and updated version of User)
+
+
+## Admin tables
+
+### Security Role (Table)
+Security Roles define what actions a user can carry out, this maybe the ability to create, amend, delete or view an entity or carry out a process eg. Create Quote, copy quote etc. 
+* Company
+* SubCompany
+* RoleID eg. 1
+* Role Name eg. UserAdmin
+
+### User Role Action (table)
+A linking table, linking actions (view amend delete) to roles.
+* Company
+* SubCompany
+* RoleActionID
+* RoleID  eg. 1 
+* ActionID  eg. 32
+* ActionName - eg. Amend Client
+
+- example records show how a Person with a security role of UserAdmin can cary out action 32 - Amend Client.
+
+
+
