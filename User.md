@@ -1,3 +1,5 @@
+## Introduction
+
 Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a role of type User. Each user has security roles these roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and SubCompany) If they do not have a subcompany set they can see all data for all subcompanies below that company. 
 
 Users can be grouped within one of three groups: (defined by the user role)
@@ -6,14 +8,6 @@ Users can be grouped within one of three groups: (defined by the user role)
 * Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
 What they can see will be defined by their company and user role, the actions that they can perform will be defined by their security roles.
 In time (Future enhancement) different screens will be available depending on your user role. 
-
-### Logging On
-* Security controls access to the system
-* Enter Username(email address) and password to enter the system
-* Remember Username and password - checkbox
-* Forgotten Password Link.
-  * Emails a one time link to the user, link expires after 24hrs.
-* Standard log on functionality
 
 ### User Access
 * Pre-defined users have access to system, only if you have already been granted access to the system can you add a further user to the system
@@ -27,7 +21,15 @@ In time (Future enhancement) different screens will be available depending on yo
   * Action: View own User record (including security roles)
   * Action: Change Password
 
-## Screen
+## Screens
+
+### Logging On Screen
+* Security controls access to the system
+* Enter Username(email address) and password to enter the system
+* Remember Username and password - checkbox
+* Forgotten Password Link.
+  * Emails a one time link to the user, link expires after 24hrs.
+* Standard log on functionality
 
 ### Forgotten Password Link / User Password Expired / Change Password Screen
 * Screen access gained either via one time link emailed to a forgetful user or on logging in once user password record has expired.
