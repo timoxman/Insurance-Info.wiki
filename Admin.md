@@ -10,9 +10,8 @@ Administration. - a key attribute of the system is the need for it to be flexibl
 In terms of functionality this part of the system is very simple. This part of the system allows a set of tables to be edited. The tables are independent of each other (except where stated). The clever part is how these tables are used in the rest of the system to control how the system works.
 Each table below should be available from its own sub menu option, below the Administration menu.
 
+## The tables:
 Listed here are just the generic Administration Tables, admin tables relating to particular sub systems are contained within those subsystems
-
-The tables:
 
 ### Environment Configuration Table
 
@@ -37,8 +36,6 @@ or
 (allow many rows on table)
 
 
-
-
 ### Error Message Table 
 So that the error message text is flexible the error messages will be stored on a table. When displayed to the screen both an error number and a message will be displayed.
 **Columns**
@@ -54,15 +51,23 @@ Data segregation is required within the system and should be built from the begi
 * Company Name 
 * Currency
 
-### SubCompany Table
+### SubCompany Configuration Table
 Additional data segregation achieved by having a SubCompany table
 * SubCompanyID (not 0)
 * CompanyID
 * Sub Company Name 
 
 
-### Custom list configuration Table
-(dependent on company, active from to), field configuration (for a different company, scheme have different validation rules)
+### Custom List configuration Table
+Where drop down lists exist in the system they will mostly be controlled by what is found in this table. The table will allow us to build up a list of list items which are then available in drop down fields
+* ListItemID
+* Company
+* SubCompany
+* ListID
+* Scheme/Product (different product, scheme can have the same list but have different values)
+* Value
+* ActiveFrom
+* ActiveTo (blank if valid for ever)
 
 ### Field configuration Table
 * ID - The ID of the row (value generated)
@@ -96,6 +101,7 @@ The rows on the table will be created
 * Delete available - boolean (can a row be deleted)
 * Restore available - boolean (once a row is deleted is it able to be restored)
 
+## Product Tables
 
 [Product Builder](https://github.com/timoxman/Insurance-Info/wiki/ProductBuilder) - Product definitions stored here
 
@@ -105,10 +111,13 @@ The rows on the table will be created
 
 ### Scheme Configuration Table(allow different rates), 
 
+## User Tables
 
+### Security Role 
+Defines a role, which contains a collection of actions a user can do. 
+See User section for details [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
 
-### User Admin (create users), Security Role (allows you to do something within a particular company), 
-[Security](https://github.com/timoxman/Insurance-Info/wiki/Security) definition
+## Client Tables
 
 ### Client Role (eg.group risk policyholder, broker)
 
