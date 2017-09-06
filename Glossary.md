@@ -10,10 +10,17 @@
 
 ## F G H I J 
 * Insurance company/MGA - company who will buy our software, manages a bunch of insurance polices.
+* GDPR - general data protection regulation, EU data protection regulation, to be implemented May 2018.
+  * Personal data to be identified
+  * Personal Sensitive data to be identified
+  * Personal and Personal Sensitive data to be stored encrypted on database
+  * Able to easily retrieve all data stored about an individual
+  * Able to delete or anonymise data about an individual when we no longer need to store info about individual
 
 ## K L M N O
 * MGA - managing general agent
 * Member - an employee of an organisation
+* Module - Subsystem within the system, eg. User Client Policy etc. Generally functionality within each subsystem is quite contained, but obvoiusly for system to work data is shared across subysystems.
 
 ## P Q R S T  
 * Policyholder - the individual or person who buys the insurance policy
