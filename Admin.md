@@ -96,6 +96,20 @@ The rows on the table will be created
 * Restore available - boolean (once a row is deleted is it able to be restored)
 
 
+### Data Dictionary Table Table
+The system should be self documenting - through this wiki away when its built
+* TableID
+* Table Name
+
+### Data Dictionary Field Table
+* FieldID
+* Field Name
+* TableID
+* Description
+* CustomListID
+* Personal/Sensitive - flag P/S/neither
+* Subsystem Owner eg. User/Client/Policy etc..
+
 ## Product Tables
 
 [Product Builder](https://github.com/timoxman/Insurance-Info/wiki/ProductBuilder) - Product definitions stored here
