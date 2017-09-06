@@ -32,6 +32,7 @@ User Security: Tidy Up section [Security](https://github.com/timoxman/Insurance-
 * Forgotten Password Link.
   * Emails a one time link to the user, link expires after 24hrs.
 * Standard log on functionality
+* Action: Log on, Forgotten Password.
 
 ### Forgotten Password Link / User Password Expired / Change Password Screen
 * Screen access gained either via one time link emailed to a forgetful user or on logging in once user password record has expired.
