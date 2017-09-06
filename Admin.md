@@ -1,12 +1,16 @@
+## Extra Notes - shouldn't be here:
 
 Group quotes by engagements
 Have a push to portal flag
 
+## Introduction
 
 Administration. - a key attribute of the system is the need for it to be flexible and configurable, the administration module of the system allows this to be possible. The flexibility of the system is controlled by a number of configuration tables. When set up the listed configuration would allow the client and quote parts of the system to work differently for different companies or products or schemes etc. providing the required flexibility.
 
 In terms of functionality this part of the system is very simple. This part of the system allows a set of tables to be edited. The tables are independent of each other (except where stated). The clever part is how these tables are used in the rest of the system to control how the system works.
 Each table below should be available from its own sub menu option, below the Administration menu.
+
+Listed here are just the generic Administration Tables, admin tables relating to particular sub systems are contained within those subsystems
 
 The tables:
 
@@ -24,6 +28,17 @@ The tables:
 **Special Processing**
 * Only one record is allowed to be created on this table. (error message displayed if create 
 
+or
+
+* Company 
+* SubCompany
+* Field Name eg. Colour
+* Field Value eg. HexValue
+(allow many rows on table)
+
+
+
+
 ### Error Message Table 
 So that the error message text is flexible the error messages will be stored on a table. When displayed to the screen both an error number and a message will be displayed.
 **Columns**
@@ -35,9 +50,16 @@ So that the error message text is flexible the error messages will be stored on 
 ### Company Configuration Table (administration company)
 Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
 **Columns**
-* ID (not 0)
+* CompanyID (not 0)
 * Company Name 
 * Currency
+
+### SubCompany Table
+Additional data segregation achieved by having a SubCompany table
+* SubCompanyID (not 0)
+* CompanyID
+* Sub Company Name 
+
 
 ### Custom list configuration Table
 (dependent on company, active from to), field configuration (for a different company, scheme have different validation rules)
