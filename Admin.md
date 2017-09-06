@@ -57,8 +57,7 @@ Additional data segregation achieved by having a SubCompany table
 * CompanyID
 * Sub Company Name 
 
-
-### Custom List configuration Table
+### Custom List Configuration Table
 Where drop down lists exist in the system they will mostly be controlled by what is found in this table. The table will allow us to build up a list of list items which are then available in drop down fields
 * ListItemID
 * Company
@@ -69,7 +68,7 @@ Where drop down lists exist in the system they will mostly be controlled by what
 * ActiveFrom
 * ActiveTo (blank if valid for ever)
 
-### Field configuration Table
+### Field Configuration Table
 * ID - The ID of the row (value generated)
 * FieldID - the ID of the field provided by developers to reference where table appears on which screen.
 * FieldName
@@ -85,7 +84,7 @@ Where drop down lists exist in the system they will mostly be controlled by what
 * CustomListID - if the field is a drop down list the reference of the CustomListID which will contain the drop down values.
 * Cross validation/complex validation - how? store bit of code against record..
 
-### Table configuration Table
+### Table Configuration Table
 The rows on the table will be created 
 * ID - The ID of the row
 * TableID - the ID of the table provided by developers to reference where table appears on which screen.
@@ -101,6 +100,7 @@ The rows on the table will be created
 * Delete available - boolean (can a row be deleted)
 * Restore available - boolean (once a row is deleted is it able to be restored)
 
+
 ## Product Tables
 
 [Product Builder](https://github.com/timoxman/Insurance-Info/wiki/ProductBuilder) - Product definitions stored here
@@ -111,11 +111,15 @@ The rows on the table will be created
 
 ### Scheme Configuration Table(allow different rates), 
 
+
+
 ## User Tables
 
 ### Security Role 
 Defines a role, which contains a collection of actions a user can do. 
 See User section for details [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
+
+
 
 ## Client Tables
 
