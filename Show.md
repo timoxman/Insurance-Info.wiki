@@ -19,6 +19,9 @@ Louise Lynes
 Nancy
 Sue Stanton
 Michael Thompson
+Big Dan
+Guy from EB
+John Richie
 
 Phil Niz - UI
 Tom Baker
