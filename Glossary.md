@@ -10,7 +10,7 @@
 
 ## F G H I J 
 * Insurance company/MGA - company who will buy our software, manages a bunch of insurance polices.
-* GDPR - general data protection regulation, EU data protection regulation, to be implemented May 2018.
+* [GDPR](https://github.com/timoxman/Insurance-Info/wiki/GDPR) - general data protection regulation, EU data protection regulation, to be implemented May 2018.
   * Personal data to be identified
   * Personal Sensitive data to be identified
   * Personal and Personal Sensitive data to be stored encrypted on database
