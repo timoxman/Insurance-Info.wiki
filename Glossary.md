@@ -4,7 +4,8 @@
 * Entity - an important 'thing' in the system. eg, Client Policy Claim, Quote. 
 * Error message - a validation message which stops the progress through the process
 * ETL – extract transform and load.. process of moving data from one system to another
-* EB - Employee Benefits, sometims called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or their families.
+* EB - Employee Benefits, sometimes called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or their families.
+* Client Segregation - Each user can only see a certain set of data within the system. They are segregated from some of the data. Segregation is controlled via the Company and SubCompany the user belongs to and if the user is attached to a client which has a client role of broker or policyholder, then further more they will only be able to see data for that Broker or Policyholder.
 * Configuration - providing flexibility in the system via amending meta data rather than making coding changes
 * Cover - a particular risk the insurance policy covers, often policy will insure several covers
 
