@@ -30,7 +30,6 @@ or
 * Field Value eg. HexValue
 (allow many rows on table)
 
-
 ### Error Message Table 
 So that the error message text is flexible the error messages will be stored on a table. When displayed to the screen both an error number and a message will be displayed.
 **Columns**
@@ -38,19 +37,6 @@ So that the error message text is flexible the error messages will be stored on 
 * Company
 * Message Text
 * Error/Warning
-
-### Company Configuration Table (administration company)
-Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
-**Columns**
-* CompanyID (not 0)
-* Company Name 
-* Currency
-
-### SubCompany Configuration Table
-Additional data segregation achieved by having a SubCompany table
-* SubCompanyID (not 0)
-* CompanyID
-* Sub Company Name 
 
 ### Custom List Configuration Table
 Where drop down lists exist in the system they will mostly be controlled by what is found in this table. The table will allow us to build up a list of list items which are then available in drop down fields
@@ -95,7 +81,6 @@ The rows on the table will be created
 * Delete available - boolean (can a row be deleted)
 * Restore available - boolean (once a row is deleted is it able to be restored)
 
-
 ### Data Dictionary Table Table
 The system should be self documenting - through this wiki away when its built
 * TableID
@@ -109,6 +94,24 @@ The system should be self documenting - through this wiki away when its built
 * CustomListID
 * Personal/Sensitive - flag P/S/neither
 * Subsystem Owner eg. User/Client/Policy etc..
+
+
+## Client Segregation
+Client segregation is mainly controlled by the Company and Subcompany the User belongs to.
+
+### Company Configuration Table (administration company)
+Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
+**Columns**
+* CompanyID (not 0)
+* Company Name 
+* Currency
+
+### SubCompany Configuration Table
+Additional data segregation achieved by having a SubCompany table
+* SubCompanyID (not 0)
+* CompanyID
+* Sub Company Name 
+
 
 ## Product Tables
 
