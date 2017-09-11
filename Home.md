@@ -23,7 +23,8 @@ The below pages give some rather generic information to provide an introduction 
 Further details of each component are provided below:
 1. [Administration](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
 2. [User](https://github.com/timoxman/Insurance-Info/wiki/User) 
-  * Security
+  * [Security](https://github.com/timoxman/Insurance-Info/wiki/Security)
+  * [Client Segregation](https://github.com/timoxman/Insurance-Info/wiki/ClientSegregation)
 3. [Workflow](https://github.com/timoxman/Insurance-Info/wiki/Workflow)
 4. [Client](https://github.com/timoxman/Insurance-Info/wiki/Client)
   * Notes
