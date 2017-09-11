@@ -96,7 +96,11 @@ The system should be self documenting - through this wiki away when its built
 * Subsystem Owner eg. User/Client/Policy etc..
 
 
+## Client Segregation
+Controlling what data a user can see
 
+### Company Configuration Table (administration company)
+### SubCompany Configuration Table
 
 
 ## Product Tables
