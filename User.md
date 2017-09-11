@@ -1,13 +1,13 @@
 ## Introduction
 
-Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a role of type User. Each user has security roles these roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and SubCompany) If they do not have a subcompany set they can see all data for all subcompanies below that company. 
+Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a Client Role of type User. Each user has security roles these security roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and Subcompany) If they do not have a Subcompany set they can see all data for all Subcompanies below that company. 
 
 Users can be grouped within one of three groups: (defined by the Client Role)
 * Insured ( employees of the insurance company) - can see all data within their Company/SubCompany
 * Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
 * Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
-What they can see will be defined by their company and user role, the actions that they can perform will be defined by their security roles.
-In time (Future enhancement) different screens will be available depending on your user role. 
+What they can see will be defined by their company and Client role, the actions that they can perform will be defined by their security roles.
+In time (Future enhancement) different screens will be available depending on your Client role. 
 
 User Security: Tidy Up section [Security](https://github.com/timoxman/Insurance-Info/wiki/Security) 
 
@@ -91,7 +91,7 @@ A linking table, linking actions (view amend delete) to roles.
 * ActionID  eg. 32
 * ActionName - eg. Amend Client
 
-- example records show how a Person with a security role of UserAdmin can cary out action 32 - Amend Client.
+- example records show how a Person with a security role of UserAdmin can carry out action eg. 32 - Amend Client.
 
 
 
