@@ -5,7 +5,7 @@ Everyone using the system will log on to the system first as a 'User'. A User is
 #### [Roles Based Security](https://github.com/timoxman/Insurance-Info/wiki/Security) 
 Each user has a set of security roles attached to it (0,1 or many), these Security roles grant the user the ability to carry out a particular set of actions available within the system. 
 
-#### [Client Segregation](https://github.com/timoxman/Insurance-Info/wiki/Client Segregation)
+#### [Client Segregation](https://github.com/timoxman/Insurance-Info/wiki/ClientSegregation)
 Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and Subcompany) If they do not have a Subcompany set they can see all data for all Subcompanies below that company. 
 
 Users can be grouped within one of three groups: (defined by the Client Role)
