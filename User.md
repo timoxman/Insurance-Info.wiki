@@ -2,7 +2,7 @@
 
 Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a role of type User. Each user has security roles these roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and SubCompany) If they do not have a subcompany set they can see all data for all subcompanies below that company. 
 
-Users can be grouped within one of three groups: (defined by the user role)
+Users can be grouped within one of three groups: (defined by the Client Role)
 * Insured ( employees of the insurance company) - can see all data within their Company/SubCompany
 * Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
 * Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
