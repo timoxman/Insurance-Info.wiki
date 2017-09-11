@@ -1,20 +1,30 @@
 ## Introduction
 
-Everyone using the system will log on to the system first as a User. A User is made up of a user record attached to a client record with a Client Role of type User. Each user has security roles these security roles grant the user the ability to do stuff. Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and Subcompany) If they do not have a Subcompany set they can see all data for all Subcompanies below that company. 
+Everyone using the system will log on to the system first as a 'User'. A User is made up of a user record attached to a client record with a Client Role of type User/Broker/Policyholder. 
 
-Users can be grouped within one of three groups: (defined by the Client Role)
-* Insured ( employees of the insurance company) - can see all data within their Company/SubCompany
-* Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
-* Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
-What they can see will be defined by their company and Client role, the actions that they can perform will be defined by their security roles.
-In time (Future enhancement) different screens will be available depending on your Client role. 
+#### Roles Based Security
+Each user has a set of security roles attached to it (0,1 or many), these Security roles grant the user the ability to carry out a particular set of actions available within the system. 
 
 User Security: Tidy Up section [Security](https://github.com/timoxman/Insurance-Info/wiki/Security) 
+
+#### Client Segregation
+Each user will be attached to a company and (maybe) a sub-company. The company the user belongs to control what data the user can see. (A user can only see other data within the same company and Subcompany) If they do not have a Subcompany set they can see all data for all Subcompanies below that company. 
+
+Users can be grouped within one of three groups: (defined by the Client Role)
+* User ( employees of the insurance company) - can see all data within their Company/SubCompany
+* Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
+* Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
+
+**Summary** - What they can see will be defined by their company and Client role, the actions that they can perform will be defined by their security roles.
+In time (Future enhancement) different screens will be available depending on your Client role. 
+
 
 ### User Access
 * Pre-defined users have access to system, only if you have already been granted access to the system can you add a further user to the system
 * Password expires after 30 days.
 * When Password entered need to monitor strength of password entered, ensure it passes threshold.
+* On session inactivity - the system should automatically log out after a period of time
+* (Future enhancement) Ability to interface User accounts with Active Directory account -negates the need to log in with username and password. 
 
 ### Home Page - User Functionality (Process)
 * From Home page User can
@@ -79,19 +89,24 @@ Admin tables to control configurable functions within User subsystem
 Security Roles define what actions a user can carry out, this maybe the ability to create, amend, delete or view an entity or carry out a process eg. Create Quote, copy quote etc. 
 * Company
 * SubCompany
-* RoleID eg. 1
-* Role Name eg. UserAdmin
+* RoleID - eg. 1
+* Role Name - eg. UserAdmin
 
-### User Role Action (table)
-A linking table, linking actions (view amend delete) to roles.
+### Security Role Action (table)
+A linking table, linking actions (view, amend, delete client) to a Security roles.
 * Company
 * SubCompany
 * RoleActionID
-* RoleID  eg. 1 
-* ActionID  eg. 32
-* ActionName - eg. Amend Client
+* RoleID  - eg. 1 
+* ActionID  - eg. 32
 
-- example records show how a Person with a security role of UserAdmin can carry out action eg. 32 - Amend Client.
+### Action Table
+A table listing all of the actions available to be created
+* ActionID - eg. 32
+* ActionName - eg. Amend Client
+* Action Description eg. Ability to amend a client, triggered from screen xyz.
+
+- The example records show how a person with a security role of UserAdmin can carry out action eg. 32 - Amend Client.
 
 
 
