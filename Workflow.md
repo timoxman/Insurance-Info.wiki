@@ -23,3 +23,5 @@ Each instance of a task has a dynamic list of information stored about the task,
 
 On the fly send a process off to another person for comment and then bring it back to the standard process.
 
+
+The completion of an action. E.g. View quote, bind quote may trigger a workflow action
