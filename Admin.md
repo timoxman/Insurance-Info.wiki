@@ -96,21 +96,7 @@ The system should be self documenting - through this wiki away when its built
 * Subsystem Owner eg. User/Client/Policy etc..
 
 
-## Client Segregation
-Client segregation is mainly controlled by the Company and Subcompany the User belongs to.
 
-### Company Configuration Table (administration company)
-Data segregation is required within the system and should be built from the beginning. Users will be belong to one or more companies and will only be able to see other data which belongs to that company.
-**Columns**
-* CompanyID (not 0)
-* Company Name 
-* Currency
-
-### SubCompany Configuration Table
-Additional data segregation achieved by having a SubCompany table
-* SubCompanyID (not 0)
-* CompanyID
-* Sub Company Name 
 
 
 ## Product Tables
