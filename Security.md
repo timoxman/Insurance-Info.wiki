@@ -1,4 +1,5 @@
 ## Roles based security.
+The roles based security of the system will control the permissions of the [user] (https://github.com/timoxman/Insurance-Info/wiki/User) 
 * Each user has a set of security roles attached to it (0,1 or many), these Security roles grant the user the ability to carry out a particular set of actions available within the system.
 
 * Each user has 1 or many security roles, a security role defines a set of actions a user with that role can carry out within the system.
