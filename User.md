@@ -15,8 +15,10 @@ Users can be grouped within one of three groups: (defined by the Client Role)
 * Broker (this is the intermediary between the insurance company and policyholder, the broker may have 0,1 or many Policyholders with the Insurance company) - can see only the data for policyholders they insure and related data.
 * Policyholder - The company we are insuring - can only see their own data - a single client record and the quotes, policies, accounts and claims attached to that client.
 
+In time (Future enhancement) different screens will be available depending on your Client role. eg. The screen that is displayed to user with the role of 'User' maybe more complex than the screen dispayed to the user with the role of 'Broker' (they need to see less)
+
 **Summary** - What they can see will be defined by their company and Client role, the actions that they can perform will be defined by their security roles.
-In time (Future enhancement) different screens will be available depending on your Client role. 
+
 
 
 ### User Access
