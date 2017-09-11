@@ -11,4 +11,29 @@
 * The security limits define the roles and responsibilities of different users.
 ** Allows Compliance - limiting screens to different user groups (The action of view claim may be restricted to only some people)
 
+## Admin tables
+Admin tables to control configurable functions within User subsystem
+
+### Security Role (Table)
+Security Roles define what actions a user can carry out, this maybe the ability to create, amend, delete or view an entity or carry out a process eg. Create Quote, copy quote etc. 
+* Company
+* SubCompany
+* RoleID - eg. 1
+* Role Name - eg. UserAdmin
+
+### Security Role Action (table)
+A linking table, linking actions (view, amend, delete client) to a Security roles.
+* Company
+* SubCompany
+* RoleActionID
+* RoleID  - eg. 1 
+* ActionID  - eg. 32
+
+### Action Table
+A table listing all of the actions available to be created
+* ActionID - eg. 32
+* ActionName - eg. Amend Client
+* Action Description eg. Ability to amend a client, triggered from screen xyz.
+
+- The example records show how a person with a security role of UserAdmin can carry out action eg. 32 - Amend Client.
 
