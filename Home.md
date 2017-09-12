@@ -6,6 +6,7 @@ The below pages give some rather generic information to provide an introduction 
 * [Idea](https://github.com/timoxman/Insurance-Info/wiki/Idea) 
 * [Principles](https://github.com/timoxman/Insurance-Info/wiki/Principles)
 * [System](https://github.com/timoxman/Insurance-Info/wiki/System)
+* [MVP](https://github.com/timoxman/Insurance-Info/wiki/MVP)
 * [Technology & Architecture](https://github.com/timoxman/Insurance-Info/wiki/Technology)
 * [Other thoughts](https://github.com/timoxman/Insurance-Info/wiki/Other)
 * [Sales](https://github.com/timoxman/Insurance-Info/wiki/Sales)
