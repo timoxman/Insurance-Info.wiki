@@ -5,9 +5,21 @@ When dealing with client records we need to remember the concepts of Client segr
 
 
 ### Client create
-**Process** - search for existing client (stop duplicate clients being created)
-* Company/Individual
-* Title, Name, address*, telephone*
+**Process** - search for existing client (stop duplicate clients being created), decide to create new client, enter client role, data entry screen displayed, action to validate and save once complete.
+* Company Name
+* Title
+* Surname
+* forename
+* Address (repeating group - more than 1 address can be captured)
+  * Address type
+  * street
+  * town
+  * city
+  * postcode
+* telephone (repeating group - more than 1 telephone number can be captured)
+  * Telephone Type
+  * Telephone number
+  * Telephone notes
 * ClientRole (controls data capture) - some added automatically
 * status eg
 ** Attributes: VIP, bad payer, staff
