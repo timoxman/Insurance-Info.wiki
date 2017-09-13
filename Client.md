@@ -1,7 +1,11 @@
-Client segregation - between different trading entities
-Lock clients for edit.
+Within the system the entity of client is definfied, this captures a record of any legal entity in the system, this maybe a policyholder, the client record associated to a user, or a broker. An important concept of a client is its client role, a client can have 1 or many client roles. The client role will control the data that is captured for a particular client. E.g. For a broker we might capture bank account details so that we can pay them commission, for a user we might hold their first name and surname.
+Client roles should be cumulative.. i.e. A client can have more than one role e.g. A user and a policyholder. This would be a policyholder who has access to the system.
 
-### Create client
+When dealing with client records we need to remember the concepts of Client segregation - depending on the company/subcompany of the user they may be restricted as to the clients that they can see within the system.between different trading entities
+
+
+### Client create
+**Process** - search for existing client (stop duplicate clients being created)
 * Company/Individual
 * Title, Name, address*, telephone*
 * ClientRole (controls data capture) - some added automatically
@@ -9,6 +13,8 @@ Lock clients for edit.
 ** Attributes: VIP, bad payer, staff
 * relationships between clients - intercompany relationships, add individual contacts to companies
 * Add Notes (see notes section below) 
+* lock user
+* lock date
 
 #### Perform aml check - workflow..?
 * interface into 3rd party solution (Factiva, Dun & BradSheet)
