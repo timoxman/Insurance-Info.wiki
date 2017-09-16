@@ -16,6 +16,10 @@ The below pages give some rather generic information to provide an introduction 
 
 #### [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface) - details of the interface to be built
 
+### Project
+
+[Daily Log]
+
 ### Modules
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
 #### [Entity Relationships](https://github.com/timoxman/Insurance-Info/wiki/Entity_Relationships) - description of relationship between main entities within the system
