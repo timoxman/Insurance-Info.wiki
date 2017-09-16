@@ -18,7 +18,7 @@ The below pages give some rather generic information to provide an introduction 
 
 ### Project
 
-[Daily Log]
+[Daily Log](https://github.com/timoxman/Insurance-Info/wiki/DailyLog)
 
 ### Modules
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
