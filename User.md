@@ -42,6 +42,7 @@ In time (Future enhancement) different screens will be available depending on yo
 * Forgotten Password Link.
   * Emails a one time link to the user, link expires after 24hrs.
 * Standard log on functionality
+* Warning displayed if caps lock is on
 * Action: Log on, Forgotten Password.
 
 ### Forgotten Password Link / User Password Expired / Change Password Screen
