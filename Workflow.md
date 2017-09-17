@@ -2,7 +2,7 @@ The workflow section of the application allows users to record pieces of work 't
 * These tasks are usually are linked to another entity such as a client or policy or claim. eg. phone the client to tell them their policy is up for renewal. 
 * The task may be required to be carried out now, or at sometime in the future. The call may need to be made to the client today, or in two weeks time. If the action is to be carried out in the future then the workflow system is acting as a diary to carry out the action. 
 * To carry out the task the user may require further pieces of information or an attachment to carry out the task. eg. respond to this email. 
-* The task may involve several sequential or parallel (task) steps, phone the client and then follow up with a letter
+* The task may involve several sequential or parallel(future?) (task) steps, phone the client and then follow up with a letter
 * Each task step may be assigned to an individual user to carry out or a group of users. 
 * An instance of a task maybe created:
   * manually - a letter is received triggering a user to create a manual task to respond to this 
@@ -11,17 +11,26 @@ The workflow section of the application allows users to record pieces of work 't
 
 A key element of the system is the way in which flexible workflow is embedded within it. An administration user can define a new workflow task that needs to occur set this up within the system by amending the administration tables. From then on a user can go into the system and create an instance of this task. This can be tracked through its life time. 
 
+### User Screens
+**Workflow Task List** - list the workflow tasks (in a table), which have a step that is either assigned to the user or the team(s) the user belongs to. Actions: - View Workflow Item, Select workflow - locks task takes user to Workflow edit screen, Complete Step, Complete Task.
+
+**Workflow Task Edit** - View the task, the step that it is in, summary information about entity its attached too.
+
+**Workflow Task View**
+
+**Workflow Task Create** - select workflow task, attach document/email (drag and drop), attach entity - search and select. (may have entity already selected depending on when you come to this screen)
+
 ### Customer Tables
 Attributes of task:
-Date completed, activity type, description. Status(started, in progresss), deadline, priority, date to action (diary date)
-Link to : client quote policy muw claim, assignment 
-Assign to user or team
+TaskID, Date Created, Created By, Date completed, Task type ID, Description. Task Status(started, in progress, complete), deadline, priority, stepID, date to action (diary date)
+Link to : client, quote, policy, MUW, claim, attachment(email & Attachment, word doc)
+AssignedTo userID or teamID
 
-### Administration tables
+### Tables
 
-Workflow tasks - piece of work to be done.. created manually or triggered from time or process occurring.
+Workflow tasks - instance of the Workflow Type, the piece of work to be done.. 
 
-Workflow type - definition of particular activity, contains at least one step
+Workflow type - Definition of particular activity, contains at least one step
 
 Workflow status - status of a workflow task, for each process defines the available statuses
 
