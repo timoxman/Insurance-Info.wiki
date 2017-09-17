@@ -4,7 +4,7 @@ The workflow section of the application allows users to record pieces of work 't
 * To carry out the task the user may require further pieces of information or an attachment to carry out the task. eg. respond to this email. 
 * The task may involve several sequential or parallel(future?) (task) steps, phone the client and then follow up with a letter
 * Each task step may be assigned to an individual user to carry out or a group of users. 
-* An instance of a task maybe created:
+* An instance of a task may be created by:
   * manually - a letter is received triggering a user to create a manual task to respond to this 
   * it maybe triggered by another process completing. eg. Once a client record is created a task is created to phone the client to welcome them.
   * it may be triggered by a timed event - on the first of the month, all claimants need to be paid.
