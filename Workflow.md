@@ -20,13 +20,12 @@ A key element of the system is the way in which flexible workflow is embedded wi
 
 **Workflow Task Create** - select workflow task, attach document/email (drag and drop), attach entity - search and select. (may have entity already selected depending on when you come to this screen)
 
-### Customer Tables
-Attributes of task:
+### Attributes of task:
 TaskID, Date Created, Created By, Date completed, Task type ID, Description. Task Status(started, in progress, complete), deadline, priority, stepID, date to action (diary date)
 Link to : client, quote, policy, MUW, claim, attachment(email & Attachment, word doc)
 AssignedTo userID or teamID
 
-### Tables
+### AdminTables
 
 Workflow tasks - instance of the Workflow Type, the piece of work to be done.. 
 
