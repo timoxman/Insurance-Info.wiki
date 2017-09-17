@@ -1,8 +1,23 @@
+The workflow section of the application allows users to record pieces of work 'tasks' that need actioning within the system. 
+* These tasks are usually are linked to another entity such as a client or policy or claim. eg. phone the client to tell them their policy is up for renewal. 
+* The task may be required to be carried out now, or at sometime in the future. The call may need to be made to the client today, or in two weeks time. If the action is to be carried out in the future then the workflow system is acting as a diary to carry out the action. 
+* To carry out the task the user may require further pieces of information or an attachment to carry out the task. eg. respond to this email. 
+* The task may involve several sequential or parallel (task) steps, phone the client and then follow up with a letter
+* Each task step may be assigned to an individual user to carry out or a group of users. 
+* An instance of a task maybe created:
+  * manually - a letter is received triggering a user to create a manual task to respond to this 
+  * it maybe triggered by another process completing. eg. Once a client record is created a task is created to phone the client to welcome them.
+  * it may be triggered by a timed event - on the first of the month, all claimants need to be paid.
 
+A key element of the system is the way in which flexible workflow is embedded within it. An administration user can define a new workflow task that needs to occur set this up within the system by amending the administration tables. From then on a user can go into the system and create an instance of this task. This can be tracked through its life time. 
+
+### Customer Tables
 Attributes of task:
 Date completed, activity type, description. Status(started, in progresss), deadline, priority, date to action (diary date)
 Link to : client quote policy muw claim, assignment 
 Assign to user or team
+
+### Administration tables
 
 Workflow tasks - piece of work to be done.. created manually or triggered from time or process occurring.
 
