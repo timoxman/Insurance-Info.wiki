@@ -1,8 +1,6 @@
 Assume the system is always open in a full desktop screen. A chosen browser should allow access the system (doesn't need to work with multiple versions of multiple browsers)
 
-### Date Time
-The date and time is stored within the system (the system date time is not used) It is this date and time which is recalled when a database record needs to be stored with a transaction date.
-* during time system is up time ticks on, but can be reset at any time. (allows testing of system)
+
 
 ### Logging on
 * Branded Page welcomes you to the system
