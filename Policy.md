@@ -47,7 +47,16 @@ Templated sections/products (should be versioned)
 * Ability to process commission clawbacks
 
 #### Renewals
+
+**Renewal invite**
+Occurs every other year
+Same rate,new premium
+
+**Renewal quote**
 Rate guarantee Expiry after 2 years
+New quote is created to generate new rate and new premium.
+
+
 
 #### Lapse
 
