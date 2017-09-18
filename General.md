@@ -12,4 +12,8 @@ This page contains some general things about the system which don't fit anywhere
 * The date and time of the system should be displayed on the screen at all times.
 
 
+The date and time is stored within the system (the system date time is not used) It is this date and time which is recalled when a database record needs to be stored with a transaction date.
+* during time system is up time ticks on, but can be reset at any time. (allows testing of system)
+
+
 
