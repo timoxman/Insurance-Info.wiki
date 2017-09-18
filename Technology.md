@@ -21,7 +21,7 @@ Further advice required to determine correct tech.
 
 Cloud hosted - SaaS
 
-Separate Database from logic.
+Separate Database from logic from presentation.
 
 Each of the modules should be independent of each other utilising some ideas from [Microservices](https://en.wikipedia.org/wiki/Microservices)
 
