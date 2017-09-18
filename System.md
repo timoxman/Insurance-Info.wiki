@@ -36,4 +36,5 @@ This should be achieved by having a configurable system. Rules stored in the dat
 * Workflow Configuration - Processes in the system would trigger the creation of pieces of work which could be handed round many people before they are complete over many stages. Configuration would control what sorts of pieces of work could be created, depending on the type of work created the 'path' round members of the organisation would be defined within the configuration.
 
 The amount of flexibility and configurability built in to the system has to be balanced with the complexity and cost to built such a flexible system. To build a highly configurable system would cost millions, would contain functionality that would never be used, increase the costs of each implementation (as each config setting would have to be set as part of the implementation phase), and not utilise the development techniques available which allow us to code great fitting bespoke functionality for each implementation as we proceed.
+
 **A balance has to be found.**
