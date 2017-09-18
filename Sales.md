@@ -1,3 +1,5 @@
+This pages details some information with regards to what to do with afinished product once its been built, how do we market and sell it to others.
+
 ### Sales
 * Need an [RFI](https://github.com/timoxman/Insurance-Info/wiki/RFI) response process.
 * Tintech? http://www.the-insurance-network.co.uk/event/tintech-2016/
