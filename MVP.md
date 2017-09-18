@@ -9,4 +9,4 @@ The software will only ever have a small customer base. To find an earlier adopt
 #### All Bells and whistles
 There is no bottomless pit to build every bit more of functionality that might be required now and in the future..
 
-** A Balance has to be found **
+**A Balance has to be found**
