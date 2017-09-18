@@ -16,7 +16,7 @@ The below pages give some rather generic information to provide an introduction 
 
 #### [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface) - details of the interface to be built
 
-### Project
+### Build Project
 
 [Daily Log](https://github.com/timoxman/Insurance-Info/wiki/DailyLog)
 
