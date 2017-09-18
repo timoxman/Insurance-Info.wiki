@@ -1,10 +1,8 @@
-Dear sir, 
+Dear Sir, 
 
 I am a start up business and have been given the opportunity to build a software application. I am looking to outsource the development and some design to an offshore partner. I'd like to speak with you to learn whether you might be the partner to work with.
 
 The application is a desktop CRUD application for a financial services firm. The initial MVP application would contain a user module to manage user accounts and security, a client module to create customers within the system. A product module to define a set of products that could be sold, and a quote module which allows you to apply those products to a client to generate a price and terms & conditions. Processes would be tightly bound to workflow/diary module. The initial MVP would contain about 20 screens. I imagine that the solution would be expanded in the future with additional modules/enhancements built by my chosen partner alongside a pool of developers I have access to in the uk.
-
-
 
 Do you have any experience of Similar systems which you could draw on? What technology stack would you recomend  to use? How many developers are there within your organisation who specialise in that stack? What software design methodologies do you use?
 
