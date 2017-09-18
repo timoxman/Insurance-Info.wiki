@@ -23,7 +23,7 @@ The below pages give some rather generic information to provide an introduction 
 ### Modules
 #### [Modules](https://github.com/timoxman/Insurance-Info/wiki/Modules) - The system is built up with several reasonably independent but connected components. This page provides an overview of these different system components. 
 #### [Entity Relationships](https://github.com/timoxman/Insurance-Info/wiki/Entity_Relationships) - description of relationship between main entities within the system
-#### [Geneneral Stuff](https://github.com/timoxman/Insurance-Info/wiki/General) - description of some general information which doesn't fit anywhere else.
+#### [General Stuff](https://github.com/timoxman/Insurance-Info/wiki/General) - description of some general information which doesn't fit anywhere else.
 
 Further details of each component are provided below:
 1. [Administration](https://github.com/timoxman/Insurance-Info/wiki/Admin) 
