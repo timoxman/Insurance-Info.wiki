@@ -26,3 +26,17 @@ The current requirements the system must support the following Products/Coverage
 * GIP Flex
 * GIP Capital options - option on GIP to pay a lump sum after a period of being off sick
 * GIP Fixed Term -  pays a % of salary if off sick for a limited period of time.
+
+### The companies
+
+The EB market in the UK is quite limited, there are only about 13 providers of EB products. The providers are:
+* Canada Life
+* Met Life
+* Aviva
+* L&G
+* Unium
+* Zurich
+* Generali - https://www.generali.co.uk/What-we-do/Employee-Benefits.html
+* RAM - http://www.ram-ltd.co.uk/current-activities/intermediary-based/our-products.html
+* Optimal - http://www.optimalprotection.co.uk/
+* Lutine - http://www.lutine.co.uk/
