@@ -1,3 +1,4 @@
+### Logging On
 1. The user goes to a URL and is confronted with a log on screen
 2. User enters his username(email) and password - click log in.
 3. User is presented with a 'home page'
