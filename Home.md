@@ -16,7 +16,7 @@ The below pages give some rather generic information to provide an introduction 
 
 #### [Interface design](https://github.com/timoxman/Insurance-Info/wiki/Interface) - details of the interface to be built
 
-#### [OverAll processes](https://github.com/timoxman/Insurance-Info/wiki/Usecases) 
+#### [Over All processes](https://github.com/timoxman/Insurance-Info/wiki/Use-Cases) Use cases to show example large process flows
 
 ### Build Project
 
