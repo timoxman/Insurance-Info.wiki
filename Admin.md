@@ -8,6 +8,17 @@ Each table below should be available from its own sub menu option, below the Adm
 ## The tables:
 Listed here are just the generic Administration Tables, admin tables relating to particular modules are contained within those subsystems
 
+Every table should have 
+* company
+* subcompany
+* activefrom
+* activeto 
+* releaseId - link tow to a particular change so the row can be migrated from one environment to another, with all other related changes.
+* updateuserid - who updated it (admin user)
+* updatedate - when last updated
+
+
+
 ### Environment Configuration Table
 
 **Columns**
