@@ -1,6 +1,9 @@
 ####Interfaces
-* Ability to Interface to general ledger (GL)
-  * output file
+* Ability to Interface to SAP general ledger (GL)
+  * output file - chart of accounts, particular codes required for each transaction type
+* ability to record payments to be sent out (paid by DC) - file out
+* ability to confirm payments have been paid - file in
+* ability to record receipts in.. (bank statement)
 
 ####DD and BACS collections
 * Ability to create file of required dd payments.
