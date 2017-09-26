@@ -43,4 +43,4 @@ The EB market in the UK is quite limited, there are only about 13 providers of E
 
 ### Future of employee Benefits
 
-An article written [here]
+An article written [here](https://github.com/timoxman/Insurance-Info/wiki/johnRichie)
