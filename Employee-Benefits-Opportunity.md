@@ -40,3 +40,7 @@ The EB market in the UK is quite limited, there are only about 13 providers of E
 * RAM - http://www.ram-ltd.co.uk/current-activities/intermediary-based/our-products.html
 * Optimal - http://www.optimalprotection.co.uk/
 * Lutine - http://www.lutine.co.uk/
+
+### Future of employee Benefits
+
+An article written [here]
