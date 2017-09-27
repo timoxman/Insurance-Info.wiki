@@ -8,3 +8,5 @@
       - the user can only see/search for clients/quotes/policies/claims that also belong to the same company.
     - The menu options available to them (actions) are limited by the security roles attached to their user record.
 4. the User can log off and is returned to the log on screen
+
+[Back to processes](https://github.com/timoxman/Insurance-Info/wiki/Use-Cases)
