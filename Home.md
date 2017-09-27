@@ -1,5 +1,12 @@
 Welcome to the Insurance-Info wiki!
 
+
+https://drive.google.com/drive/folders/0B4oFbJ3MPwnHRl9pd1pCTFBvVGs
+
+
+*Trello board* is created here: https://trello.com/timbox2
+
+
 ### General Contents
 The below pages give some rather generic information to provide an introduction to the idea and some principles to follow.:
 
