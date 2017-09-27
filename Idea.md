@@ -16,14 +16,14 @@ There are many suppliers out there including
 * Accenture/Duck Creek - suite
 * SSP - Pure/Select Insurance
 * Majesco
-* Fadata
+* Fadata - INSIS
 * Target (ex Harlosh)
 
-Some old tech, some new, most new stuff is written in Java, C, Oracle or a MS stack. They don't look that nice. Very expensive, hard to configure, hard and expensive to install and hard to expand with new functionality. They rely on software with high licence fees which makes the ongoing costs of the solutions expensive.
+Some old tech, some new, most new stuff is written in Java, C, Oracle or a MS stack. They don't look that nice. Very expensive, hard to configure, hard and expensive to install and hard to expand with new functionality. They rely on software with high licence fees which makes the ongoing (run) costs of the solutions expensive.
 
 Insurance companies normally buy package insurance solutions, to leverage newer technology, share costs with other insurers, because they are not in technology they don't want to build themselves. They are tough customers wanting a lot. Security and a lack of risk (ironic that) are key to their software selection process. Once they have installed a platform they are generally quite tied to that solution, it takes a lot to migrate from one solution to another, a solution often imposes processes, and data requirements which are quite hard to change for larger organisations.
 
-With latest tech (Rails, Angular), can you build quickly an equivalent system, feature rich, beautiful interface, hosted solution, configurable, but not too configurable that its hard to implement? Auto testing, migration of configuration into live. Can it be quicker to build, with a better more modern UI, feature rich (focus on the functionality required)?
+With latest tech (Rails, Angular), can you build quickly an equivalent system, feature rich, beautiful interface, hosted solution, configurable, but not too configurable that its hard to implement? Auto testing, migration of configuration into live. Can it be quicker to build, with a better more modern UI, feature rich (focus on the functionality required just for the sort of insurance we are trying to administer)?
 
 A system built like this would be attractive to smaller insurance companies and MGAs (managing general agents) They would be more receptive to new entrants and more likely to evaluate the offering on functionality, price and 'look and feel' rather than reputation of the company.
 
