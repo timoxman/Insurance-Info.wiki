@@ -11,6 +11,8 @@ The system needs to have a couple of USP's. (There is other software out there, 
   * Flexibility to set system up in different ways 
   * Flexibility to allow business to be transacted in different ways, proceed through new business transactions and interact with the broker in different ways.
 * Easy to configure, allow the system to be adapted for different opportunities.
+  * But not too configurable that it is hard to set up and install with each insurer
+  * But not too configurable that the system looks 'generic'. Sometimes solutions are so generic that they application doesn't 'fit' the insurance company or products they are trying to sell too well. 
 * Allow configuration/Implementation process to be run in agile way
 * UI Looks absolutely stunning, new professional corporate and 'brand-able'
   * Smoking fields, moving buttons, lots of embedded help, embedded documentation.
@@ -28,4 +30,4 @@ The system needs to have a couple of USP's. (There is other software out there, 
   * available only as a cloud hosted solution
 * It only needs to work on 1 browser (specified)
 * Limited Multi language and multi currency support
-* It only needs to work in a desktop environment - screens do not need to be responsive
+* It only needs to work in a desktop environment - screens do not need to be responsive to mobile devices
