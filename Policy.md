@@ -1,3 +1,18 @@
+****New****
+* GLA - rated by benefit (benefit * rate = premium), u/w by benefit (FCL is expressed as a limit of benefit)
+* GIP - Now (rate by Benefit)
+** Quotation: rated by Benefit now, when we present to a broker, we convert to a rate by Salary
+** In Phoenix: Costed by Salary (salary * rate = premium)
+** U/W by Salary (this detrimentally impacts low earners and puts them disproportionately above FCL)
+* In the future Rated by Salary
+** GIP - Future (rate by salary)
+** Costed by Salary
+** U/w by Benefit
+
+
+
+
+
 General Things to think about.
 * Quote and buy, or buy only
 * multi section/Item/Insured Object
