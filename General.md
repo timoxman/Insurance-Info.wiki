@@ -4,7 +4,7 @@ This page contains some general things about the system which don't fit anywhere
 
 * Group quotes by engagements
 * Have a push to portal flag
-* GLA - rated by benefit, GIP rate by Benefit now, in future by salary
+
 
 
 ## Date and Time
