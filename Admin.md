@@ -5,6 +5,10 @@ Administration. - a key attribute of the system is the need for it to be flexibl
 In terms of functionality this part of the system is very simple. This part of the system allows a set of tables to be edited. The tables are independent of each other (except where stated). The clever part is how these tables are used in the rest of the system to control how the system works.
 Each table below should be available from its own sub menu option, below the Administration menu.
 
+## Functionality
+
+
+
 ## The tables:
 Listed here are just the generic Administration Tables, admin tables relating to particular modules are contained within those subsystems
 
