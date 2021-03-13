@@ -7,7 +7,7 @@ Each table below should be available from its own sub menu option, below the Adm
 
 ## Functionality
 
-
+migration of configuration into live.
 
 ## The tables:
 Listed here are just the generic Administration Tables, admin tables relating to particular modules are contained within those subsystems
