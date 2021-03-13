@@ -11,3 +11,5 @@ x001 Client
 x
 
 ## Other Rubbish
+
+[0050 Rest of Rubbish] https://github.com/timoxman/Insurance-Info/wiki/0050-Rest-of-Rubbish
