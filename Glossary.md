@@ -40,7 +40,9 @@ Insurance company/MGA - company who will buy our software, manages a bunch of in
 ## U V W X Y Z
 * USP – unique selling point, the idea that any product sold, (from cars to food to software) must have something unique which makes it better than the competition and gives a compelling reason why it would be purchased above any other competing product.
 * User - User is an individual with a unique log on to the system, a user will belong to a Tenant(s), they are a special type of client and will be one of three types
+
 ** Work for an Insurance company (The Tenant)
+
 ** Work for an Insurance broker who has sold or would like to introduce business to the insurance company/MGA
 ** An Insured, have requested/hadve/or had a policy with the Insurance company.
 * Warning Message - a validation message which notifies the user of something, but they are able to continue through process
