@@ -8,15 +8,18 @@
 * Client Segregation - Each user can only see a certain set of data within the system. They are segregated from some of the data. Segregation is controlled via the Company and SubCompany the user belongs to and if the user is attached to a client which has a client role of broker or policyholder, then further more they will only be able to see data for that Broker or Policyholder.
 * Configuration - providing flexibility in the system via amending meta data rather than making coding changes
 * Cover - a particular risk the insurance policy covers, often policy will insure several covers
+* claims validation - An insurance business process where a notified claim is analysed and it is decided whether the claim should be accepted and the insurance company indemnify the insured.
 
 ## F G H I J 
-* Insurance company/MGA - company who will buy our software, manages a bunch of insurance polices.
+* FNOL - First Notification of Lost - The insurance business process where the insurance company is notified that a loss has occured. 
+Insurance company/MGA - company who will buy our software, manages a bunch of insurance polices.
 * [GDPR](https://github.com/timoxman/Insurance-Info/wiki/GDPR) - general data protection regulation, EU data protection regulation, to be implemented May 2018.
   * Personal data to be identified
   * Personal Sensitive data to be identified
   * Personal and Personal Sensitive data to be stored encrypted on database
   * Able to easily retrieve all data stored about an individual
   * Able to delete or anonymise data about an individual when we no longer need to store info about individual
+* Indemnify - the process the insurance company carries out to put the insured back to the state they were in before the claim occured.
 
 ## K L M N O
 * MGA - managing general agent
