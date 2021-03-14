@@ -1,4 +1,5 @@
-This pages details some information with regards to what to do with afinished product once its been built, how do we market and sell it to others.
+###Introduction
+This pages details some information with regards to what to do with a finished product once its been built, how do we market it and sell it to the first insurance company/MGA.
 
 ### Sales
 * Need an [RFI](https://github.com/timoxman/Insurance-Info/wiki/RFI) response process.
