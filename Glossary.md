@@ -5,6 +5,7 @@
 * Error message - a validation message which stops the progress through the process
 * ETL – extract transform and load.. process of moving data from one system to another
 * EB - Employee Benefits, sometimes called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or their families.
+* Client - Any leagla entity which needs to be represented within the system.
 * Client Segregation - Each user can only see a certain set of data within the system. They are segregated from some of the data. Segregation is controlled via the Company and SubCompany the user belongs to and if the user is attached to a client which has a client role of broker or policyholder, then further more they will only be able to see data for that Broker or Policyholder.
 * Configuration - providing flexibility in the system via amending meta data rather than making coding changes
 * Cover - a particular risk the insurance policy covers, often policy will insure several covers
@@ -34,8 +35,13 @@ Insurance company/MGA - company who will buy our software, manages a bunch of in
 * Product - definition of a set of cover available, eg. Private Car, Group Income Protection, Pet.
 * Policy - contact held with policyholder
 * Tile - The presentation of an App which allows a user access into a Module of the system. The number of tiles available to a user will depend on the configuration and permissions granted to the company the user works for, the type of company (insurer,broker, client) and the users own permissions. 
+* Tenant - Each  insurance company/MGA the software is delivered to will be a tenant within the system, a Tenant is a special sort of Client.
 
 ## U V W X Y Z
 * USP – unique selling point, the idea that any product sold, (from cars to food to software) must have something unique which makes it better than the competition and gives a compelling reason why it would be purchased above any other competing product.
+* User - User is an individual with a unique log on to the system, a user will belong to a Tenant(s), they are a special type of client and will be one of three types
+** Work for an Insurance company (The Tenant)
+** Work for an Insurance broker who has sold or would like to introduce business to the insurance company/MGA
+** An Insured, have requested/hadve/or had a policy with the Insurance company.
 * Warning Message - a validation message which notifies the user of something, but they are able to continue through process
 * Voluntary Benefits - member chosen, administered and paid for benefit.
