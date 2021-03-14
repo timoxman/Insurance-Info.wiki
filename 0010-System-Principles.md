@@ -2,7 +2,7 @@ A bunch of system principles
 
 ## Using the system.
 Users of the system will log on to the system (with username/password) from their office, the system should be accessible via a browser.
-A mobile version or IOS/Android App is not required. The user will be logged on to the Insurance EcoSystem where depending on the users permissions the user will have access to different modules of the system displayed as Apps or Tiles.
+A mobile version or IOS/Android App is not required. The user will be logged on to the Insurance EcoSystem where depending on the company the user works for and the users permissions the user will have access to different modules of the system displayed as Apps or Tiles.
 
 
 ## CRUD
@@ -46,7 +46,7 @@ It is a key requirement that information entered into the system can be got back
 * Secondly the system should migrate (ETL process) its database to a separate store nightly to generate daily/monthly MI(management information) reports.
 
 ## Configuration & Flexibility.
-The key to the system is configuration. One solution/system is to be built which will be able to fulfill the requirements of several different Insurance companies, to achieve this it must be flexible. Flexible, to allow it to cope with several different types of insurance cover and to allow the same system to be sold to several different insurance companies who are all going to have differing requirements. The only difference between the two systems that are sold would be the configuration between the two implementations.
+The key to the system is right amount of configuration. One solution/system is to be built which will be able to fulfill the requirements of several different Insurance companies, to achieve this it must be flexible. Flexible, to allow it to cope with several different types of insurance cover and to allow the same system to be sold to several different insurance companies who are all going to have differing requirements. The only difference between the two systems that are sold would be the configuration between the two implementations.
 
 This should be achieved by having a configurable system. Rules stored in the database would control how the system performs and the features that are available. An administration section of the application would be built to control the entry of these rules onto these tables. A very limited number of users would have access to this configuration functionality.
 * Product configuration: An insurance company will choose what sort of policy they wish to sell. To do this they will choose a 'base product' then configure it to match their business. Once this is complete they will be able to sell policies against that product. Over time the insurance company may wish to change the sort of products they want to sell, to amend the product (data capture, rates/calculations etc) they do not want come back to the developers all the time and instead need to be able to change the 'configuration' of the system themselves. The product configuration (the updating of these tables would be controlled by a 'Product Builder'
