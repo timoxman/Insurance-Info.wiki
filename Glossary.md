@@ -3,7 +3,7 @@
 * Broker/Intermediary/EBC(employee benefit consultant) - A third party organisation who would provide a service to introduce policyholders to the insurance companies.
 * Entity - an important 'thing'/object in the system which can be created, amended and deleted which the insurance company needs to record monitor nad control. eg, Client, Opportunity Policy, Claim, Quote, Note. 
 * Error message - a validation message which stops the progress through the process
-* ETL – extract transform and load.. process of moving data from one system to another
+* ETL – extract transform and load.. process of moving data from one database to another
 * EB - Employee Benefits, sometimes called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or their families.
 * Client - Any leagla entity which needs to be represented within the system.
 * Client Segregation - Each user can only see a certain set of data within the system. They are segregated from some of the data. Segregation is controlled via the Company and SubCompany the user belongs to and if the user is attached to a client which has a client role of broker or policyholder, then further more they will only be able to see data for that Broker or Policyholder.
