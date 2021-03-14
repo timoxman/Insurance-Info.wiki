@@ -29,5 +29,5 @@ x
 
 ## Other Rubbish
 
-[0050 Rest of Rubbish](https://github.com/timoxman/Insurance-Info/wiki/0050-Rest-of-Rubbish)
-[0051 sales](https://github.com/timoxman/Insurance-Info/wiki/0051-Sales)
+* [0050 Rest of Rubbish](https://github.com/timoxman/Insurance-Info/wiki/0050-Rest-of-Rubbish)
+* [0051 sales](https://github.com/timoxman/Insurance-Info/wiki/0051-Sales)
