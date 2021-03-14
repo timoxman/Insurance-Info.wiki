@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 Need to think carefully about the technology employed to build the system. Part of the USP must be the different technology used to build the system and what capabilities this allows us to do. (build quickly and cheaply using Agile methodologies) 
 
 Further advice required to determine correct technology and architecture to employ.
