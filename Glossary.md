@@ -1,7 +1,7 @@
 
 ## A B C D E
 * Broker/Intermediary/EBC(employee benefit consultant) - A third party organisation who would provide a service to introduce policyholders to the insurance companies.
-* Entity - an important 'thing' in the system. eg, Client Policy Claim, Quote. 
+* Entity - an important 'thing'/object in the system which can be created, amended and deleted which the insurance company needs to record monitor nad control. eg, Client, Opportunity Policy, Claim, Quote, Note. 
 * Error message - a validation message which stops the progress through the process
 * ETL – extract transform and load.. process of moving data from one system to another
 * EB - Employee Benefits, sometimes called Group Risk. Insurance products sold to companies to protect their employees from death (Life insurance) and illness (Health insurance). Paid for by the company, claims paid to employees (members) or their families.
@@ -11,7 +11,7 @@
 * claims validation - An insurance business process where a notified claim is analysed and it is decided whether the claim should be accepted and the insurance company indemnify the insured.
 
 ## F G H I J 
-* FNOL - First Notification of Lost - The insurance business process where the insurance company is notified that a loss has occured. 
+* FNOL - First Notification of Lost - The insurance business process where the insurance company is notified that a loss has occurred. 
 Insurance company/MGA - company who will buy our software, manages a bunch of insurance polices.
 * [GDPR](https://github.com/timoxman/Insurance-Info/wiki/GDPR) - general data protection regulation, EU data protection regulation, to be implemented May 2018.
   * Personal data to be identified
